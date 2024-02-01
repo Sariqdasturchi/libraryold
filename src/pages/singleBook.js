@@ -24,7 +24,6 @@ const SingleBook = () => {
     const [buildings, setBuildings] = useState(null);
     const [buildingID, setBuildingID] = useState('');
     const [orderBookBoolean, setOrderBookBoolean] = useState(false);
-    const navigate = useNavigate();
     const { t } = useTranslation();
 
     useEffect(() => {
@@ -82,7 +81,7 @@ const SingleBook = () => {
 
     return (
         <SingleBookPage>
-            <div className='single-page-nav'>
+            <div>
                 <Navbar />
             </div>
             <SingleBookPageGrid>
@@ -90,7 +89,7 @@ const SingleBook = () => {
                     <>
                         <SinglePageRight>
                             <SingleBookPageBox>
-                                <SingleBookBoxPageGrid className='book-grid-box'>
+                                <SingleBookBoxPageGrid>
                                     <SingeBookPageImage>
                                         <h1>
                                             <img src={'https://e-libraryrest.samdu.uz/' + VarBook?.coverImage?.fileUrl} alt='single_book_image' />

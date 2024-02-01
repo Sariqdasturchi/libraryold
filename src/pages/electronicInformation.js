@@ -14,15 +14,15 @@ const ElectronicInformation = () => {
 
 
     return (
-        <ARMBox className="arm">
+        <ARMBox>
             <Navbar />
             <div className="container">
-                <ARMMain className="arm-main">
+                <ARMMain>
                     <ARMHeader className="arm-header" data-aos="zoom-out-right">
                         <h3>{t('ELECTRONIC_INFORMATION')}</h3>
                     </ARMHeader>
                     <hr />
-                    <div className="arm-information">
+                    <div>
                         <Text delay={0} content={t('ELECTRONIC_INFORMATION1')} />
                         <Text delay={50} content={t('ELECTRONIC_INFORMATION2')} />
                         <Text delay={100} content={t('ELECTRONIC_INFORMATION3')} />

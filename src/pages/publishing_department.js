@@ -12,15 +12,15 @@ const PublishingDepartment = () => {
 
 
     return (
-        <ARMBox className="arm">
+        <ARMBox>
             <Navbar />
             <div className="container">
-                <ARMMain className="arm-main">
+                <ARMMain>
                     <ARMHeader className="arm-header" data-aos="zoom-out-right">
                         <h3>{t('PUBLISHING_DEPARTMENT')}</h3>
                     </ARMHeader>
                     <hr />
-                    <div className="arm-information">
+                    <div>
                         <Text delay={0} content={t('PUBLISHING_DEPARTMENT1')} />
                         <Text delay={50} content={t('PUBLISHING_DEPARTMENT2')} />
                         <Text delay={100} content={t('PUBLISHING_DEPARTMENT3')} />

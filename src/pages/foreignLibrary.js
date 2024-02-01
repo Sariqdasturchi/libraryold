@@ -14,15 +14,15 @@ const ForeignLibrary = () => {
 
 
     return (
-        <ARMBox className="arm">
+        <ARMBox>
             <Navbar />
             <div className="container">
-                <ARMMain className="arm-main">
-                    <ARMHeader className="arm-header" data-aos="zoom-out-right">
+                <ARMMain>
+                    <ARMHeader data-aos="zoom-out-right">
                         <h3>{t('FOREIGN_RESOURCES')}</h3>
                     </ARMHeader>
                     <hr />
-                    <div className="arm-information">
+                    <div>
                         <Text delay={0} content={t('FOREIGN_RESOURCES1')} />
                         <Text delay={50} content={t('FOREIGN_RESOURCES2')} />
                         <Text delay={100} content={t('FOREIGN_RESOURCES3')} />

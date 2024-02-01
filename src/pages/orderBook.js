@@ -4,7 +4,7 @@ import Navbar from '../components/navbar';
 import Footer from '../components/footer';
 import { IoSearchOutline } from "react-icons/io5";
 import { GoPlus } from "react-icons/go";
-import { Link, useLocation } from "react-router-dom";
+import { useLocation } from "react-router-dom";
 import { FiMinus } from "react-icons/fi";
 import Books from '../components/books';
 import { useNavigate } from "react-router-dom";

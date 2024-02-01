@@ -35,7 +35,7 @@ const OrderNav = () => {
                     <IoMdHeart style={{fontSize: '38px', margin: '0', padding: '0', marginRight: '10px'}} />
                     <button onClick={dropdownShow} className='btn' style={{color: '#fff', fontSize: '38px', outline: 'none', border: 'none', margin: '0', padding: '0', marginTop: '5px'}}><i class='bx bx-user-circle'></i></button>
                     {showdropdown &&
-                        <NavDropDownProfile className='profile-dropdown'>
+                        <NavDropDownProfile>
                             <buttun className='btn btn-success w-100 mb-1'>Profile</buttun>
                             <button className='btn btn-success w-100'>Chiqish</button>
                         </NavDropDownProfile>

@@ -75,7 +75,7 @@ const Profile = () => {
     }
 
     return (
-        <div className="profile">
+        <div>
             <Navbar />
             <div className="container">
                 <UserInfo>
@@ -88,7 +88,7 @@ const Profile = () => {
                                 <img src={UserImage} alt="user_image" />
                             </UserImageBox>
                         </UserImageComponent>
-                        <div className="user-name">
+                        <div>
                             <UserName>
                                 <h5>{UserInformation ? UserInformation?.firstName : "Topilmadi"} {UserInformation ? UserInformation?.lastName : "Topilmadi"}</h5>
                             </UserName>
@@ -116,19 +116,19 @@ const Profile = () => {
                                         <h6>{t('U_INFORMATION')}</h6>
                                     </UserInfoHeader>
                                     <UserInfoMain>
-                                        <div className="user-info-main-item">
+                                        <div>
                                             <b>{t('NAME')}</b>
                                             <p>{UserInformation?.firstName ? UserInformation?.firstName : "Topilmadi"}</p>
                                         </div>
-                                        <div className="user-info-main-item">
+                                        <div>
                                             <b>{t('LAST_NAME')}</b>
                                             <p>{UserInformation?.lastName ? UserInformation?.lastName : "Topilmadi"}</p>
                                         </div>
-                                        <div className="user-info-main-item">
+                                        <div>
                                             <b>{t('GROUP')}</b>
                                             <p>{UserInformation?.group ? UserInformation?.group : "Topilmadi"}</p>
                                         </div>
-                                        <div className="user-info-main-item">
+                                        <div>
                                             <b>{t('HEMIS_ID')}</b>
                                             <p>{UserInformation?.hemisId ? UserInformation?.hemisId : "Topilmadi"}</p>
                                         </div>
@@ -139,11 +139,11 @@ const Profile = () => {
                                         <h6>{t('CONTACT')}</h6>
                                     </UserInfoHeader>
                                     <UserInfoMain>
-                                        <div className="user-info-main-item">
+                                        <div>
                                             <b>{t('PHONE')}</b>
                                             <p>{UserInformation?.phone ? UserInformation?.phone : "Topilmadi"}</p>
                                         </div>
-                                        <div className="user-info-main-item">
+                                        <div>
                                             <b>{t('EMAIL')}</b>
                                             <p>{UserInformation?.email ? UserInformation?.email : "Topilmadi"}</p>
                                         </div>
@@ -158,7 +158,7 @@ const Profile = () => {
                                     </UserInfoHeader>
                                     <UserInfoMain>
                                         <b>{t('NO_ORDER_BOOK')}</b>
-                                        {/* <div className="user-info-main-item">
+                                        {/* <div>
                                             <b><TbPointFilled /> Chiziqli Algebra</b>
                                             <p>12/06/2023 - 12/19/2023</p>
                                         </div> */}

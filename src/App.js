@@ -9,7 +9,6 @@ import SingleBook from "./pages/singleBook";
 import OrderBook from "./pages/orderBook";
 import { I18nextProvider } from "react-i18next";
 import i18n from "./i18n/i18n";
-import OpenBook from "./pages/openBook";
 import Profile from "./pages/profile";
 import CenterAbout from "./pages/centerAbout";
 import CenterHistory from "./pages/centerHistory";
@@ -42,6 +41,7 @@ import Branch1 from "./pages/branch1";
 
 
 function App() {
+  localStorage.setItem('lang', 'uzb');
   AOS.init();
   const dispatch = useDispatch();
 
@@ -58,6 +58,8 @@ function App() {
       getUser()
   }, [])
 
+
+
   return (
     <>
       <Worker workerUrl = "https://unpkg.com/pdfjs-dist@3.4.120/build/pdf.worker.min.js" >
@@ -71,7 +73,6 @@ function App() {
               <Route path="/login" element={<Login />} />
               <Route path="/book/:id" element={<SingleBook />} />
               <Route path="/order-book" element={<OrderBook />} />
-              <Route path="/open-book" element={<OpenBook />} />
               <Route path="/profile" element={<Profile />} />
               <Route path="/center-about" element={<CenterAbout />} />
               <Route path="/center-history" element={<CenterHistory />} />

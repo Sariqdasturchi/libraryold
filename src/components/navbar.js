@@ -18,11 +18,11 @@ import LanguageSelector from './selectLanguage';
 import { useSelector } from 'react-redux';
 import { UserStore } from "../store/user";
 import { useDispatch } from "react-redux";
-import Image1 from '../images/navbar/branchs/nashriyot.webp';
-import Image2 from '../images/navbar/branchs/kataloglashtirish.jpg';
-import Image3 from '../images/navbar/branchs/service.jpg';
-import Image4 from '../images/navbar/branchs/electron.jpg';
-import Image5 from '../images/navbar/branchs/forign.webp';
+import Image1 from '../images/navbar/branchs/nashriyot.png';
+import Image2 from '../images/navbar/branchs/kataloglashtirish.png';
+import Image3 from '../images/navbar/branchs/service.png';
+import Image4 from '../images/navbar/branchs/electron.png';
+import Image5 from '../images/navbar/branchs/forign.png';
 
 
 import { toast } from 'react-toastify';
@@ -102,21 +102,21 @@ export default function Navbar() {
 
     return (
         <>
-            <Nav className='navbar'>
+            <Nav>
             <div className='container'>
-                <NavGird className='navbar-grid'>
+                <NavGird>
                     <Link to='/'>
-                        <NavLeft className='navbar-left'>
-                            <NavLogo className='logo'>
+                        <NavLeft>
+                            <NavLogo>
                                 <img src={logo} alt='logo-img' />
                             </NavLogo>
-                            <MainTitle className='main-title'>
+                            <MainTitle>
                                 <h3>{t('MAIN_HEADER')}<br /><span>{t('MAIN_HEADER2')}</span></h3>
                             </MainTitle>
                         </NavLeft>
                     </Link>
-                    <NavCenter className='navbar-center'>
-                        <NavDesktop className='desktop'>
+                    <NavCenter>
+                        <NavDesktop>
                             <ul>
                                 <li>
                                     <Link to='/'>
@@ -378,13 +378,13 @@ export default function Navbar() {
                             <LanguageSelector />
                         </SelectLanBox>
                         {Role == 3 ? 
-                            <AttendanceNav className='attendance'>
+                            <AttendanceNav>
                                 <button onClick={handleAttendane} className='btn btn-success'>{t('ATTENDANCE')}</button>
                             </AttendanceNav>
                             :
                             null
                         }
-                        <NavProfile className='profile'>
+                        <NavProfile>
                             {userInformation?.access_token ?
                                 <button onClick={dropdownShow} className='btn'><i class='bx bx-user-circle'></i></button>
                                 :
@@ -404,7 +404,7 @@ export default function Navbar() {
                                 </MobileNavButton>
                             </MobileNav>
                             {showdropdown &&
-                                <NavDropDownProfile className='profile-dropdown'>
+                                <NavDropDownProfile>
                                     {userInformation?.access_token ? 
                                         <>
                                             <button onClick={() => navigate('/profile')} className='btn btn-success w-100 mb-1'>{t('PROFILE')}</button>

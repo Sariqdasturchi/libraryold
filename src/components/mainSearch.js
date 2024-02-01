@@ -11,9 +11,9 @@ export default function MainSearch() {
     }
 
   return (
-    <MainSearchComp className='main-search'>
+    <MainSearchComp>
         <div className='container'>
-            <MainSerachBox className='main-search-box'>
+            <MainSerachBox>
                 <input onChange={(e) => setMainSearchValue(e.target.value)} className='form-control w-100 text-block border-end-0 border-start-0 border-top-0 border-bottom-0' type='text' placeholder='Search...' />
                 <button onClick={handleMainSearch} className='btn btn-success'><i class='bx bx-search'></i></button>
             </MainSerachBox>

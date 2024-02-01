@@ -23,10 +23,10 @@ export default function MainHeader() {
 
 
   return (
-    <MianHeaderClass className='main-header' style={{marginTop: '100px'}}>
+    <MianHeaderClass style={{marginTop: '100px'}}>
         <div className='container'>
-            <MainHeaderGrid className='main-header-grid'>
-                <MainHeaderLeft className='main-header-left'>
+            <MainHeaderGrid>
+                <MainHeaderLeft>
                     <MainHeaderDisktop>
                         <div>
                             <Fade left delay={1500}>
@@ -35,14 +35,14 @@ export default function MainHeader() {
                             <Fade left delay={3000}>
                                 <p>{t('MAIN_HEADER_DESCRIPTION')}</p>
                             </Fade>
-                            <MainHeaderButton className='main-header-button'>
+                            <MainHeaderButton>
                                 <button onClick={handleMainHeaderBtn} style={{display: 'flex', justifyContent: 'space-between'}} className='btn btn-success'>{t('ORDER_A_BOOK')} <i class='bx bx-right-arrow-alt'></i></button>
                                 <button onClick={handleMainHeaderMovie} className='btn border'><i class='bx bx-play-circle' style={{fontSize: '22px'}}></i> {t('WATCH_VIDEO')}</button>
                             </MainHeaderButton>
                         </div>
                         <div>
                             <Zoom>
-                                <MainHeaderRight className='main-header-right'>
+                                <MainHeaderRight>
                                     <img src={mainHeaderImg} alt='main-header-img' />
                                 </MainHeaderRight>
                             </Zoom>
@@ -52,7 +52,7 @@ export default function MainHeader() {
                 <MainHeaderMobile>
                     <div>
                         <Zoom>
-                            <MainHeaderRight className='main-header-right'>
+                            <MainHeaderRight>
                                 <img src={mainHeaderImg} alt='main-header-img' />
                             </MainHeaderRight>
                         </Zoom>
@@ -65,7 +65,7 @@ export default function MainHeader() {
                             <Fade left delay={3000}>
                                 <p>{t('MAIN_HEADER_DESCRIPTION')}</p>
                             </Fade>
-                            <MainHeaderButton className='main-header-button'>
+                            <MainHeaderButton>
                                 <button onClick={handleMainHeaderBtn} className='btn btn-success'>{t('ORDER_A_BOOK')} <i class='bx bx-right-arrow-alt'></i></button>
                                 <button onClick={handleMainHeaderMovie} className='btn border'><i class='bx bx-play-circle' style={{fontSize: '22px'}}></i> {t('WATCH_VIDEO')}</button>
                             </MainHeaderButton>

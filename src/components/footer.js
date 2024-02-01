@@ -27,7 +27,7 @@ const Footer = () => {
                         </FooterLeftBox>
                     </FooterLeft>
                     <FooterRight>
-                        <div className="footer-menu">
+                        <div>
                             <Header title={t('LINKS')} />
                             <ul>
                                 <li><FaAngleRight /> e-{t('BOOK')}</li>
