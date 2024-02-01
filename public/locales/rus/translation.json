@@ -1,0 +1,9 @@
+{
+    "NAVBAR": {
+        "HOME": "Main",
+        "CENTER": "Center",
+        "SECTIONS": "Sections",
+        "ELECTRON_BOOKS": "Electron books",
+        "ORDER_A_BOOK": "Order a book"
+    }
+}

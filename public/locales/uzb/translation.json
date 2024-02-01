@@ -1,0 +1,9 @@
+{
+    "NAVBAR": {
+        "HOME": "Bosh sahifa",
+        "CENTER": "Markaz",
+        "SECTIONS": "Bo'limlar",
+        "ELECTRON_BOOKS": "Elektron kitoblar",
+        "ORDER_A_BOOK": "Kitobga buyurtma berish"
+    }
+}
