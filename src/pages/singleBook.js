@@ -268,7 +268,7 @@ const SingeBookPageImage = styled.div`
     h1 {
 
         img {
-            width: 100%;
+            width: 80%;
         }
     }
 `

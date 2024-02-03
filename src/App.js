@@ -23,7 +23,6 @@ import SinglePosts from "./pages/singlePosts";
 import News from "./pages/news";
 import Posts from './pages/posts';
 import BackPage from "./pages/backPage";
-import { Worker } from '@react-pdf-viewer/core' ;
 
 import { useDispatch } from "react-redux";
 import { UserStore } from "./store/user";
@@ -38,6 +37,7 @@ import ErrorPage from "./pages/errorPage";
 import ScrollToTop from "./components/scrollToTop";
 import BackPageLogin from "./pages/backPageLogin";
 import Branch1 from "./pages/branch1";
+import Menuscripts from "./pages/manuscripts";
 
 
 function App() {
@@ -62,8 +62,7 @@ function App() {
 
   return (
     <>
-      <Worker workerUrl = "https://unpkg.com/pdfjs-dist@3.4.120/build/pdf.worker.min.js" >
-        <I18nextProvider i18n={i18n}>
+      <I18nextProvider i18n={i18n}>
           <BrowserRouter>
             <ScrollToTop />
             <GlobalStyle />
@@ -93,12 +92,12 @@ function App() {
               <Route path="/branch-1" element={<Branch1 />} />
               <Route path="/branch-2" element={<Branch1 />} />
               <Route path="/branch-3" element={<Branch1 />} />
-              <Route path="/branch-4" element={<Branch1 />} /> 
+              <Route path="/branch-4" element={<Branch1 />} />
+              <Route path="/menuscripts" element={<Menuscripts />} />
               <Route path="*" element={<ErrorPage />} />
             </Routes>
           </BrowserRouter>
         </I18nextProvider>
-      </Worker>
     </>
   );
 }

@@ -1,6 +1,6 @@
 import React from 'react'
 import Fade, { Zoom } from 'react-reveal'
-import mainHeaderImg from '../images/main-header/2345127-removebg-preview.png'
+import mainHeaderImg from '../images/main-header/2345127-removebg-preview.webp'
 import styled from 'styled-components'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
@@ -138,10 +138,6 @@ const MainHeaderRight = styled.div`
                 transform: translateY(30px);
             }
         }
-    }
-
-    @media (max-width: 576px) {
-        
     }
 `
 

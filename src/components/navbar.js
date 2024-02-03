@@ -18,11 +18,11 @@ import LanguageSelector from './selectLanguage';
 import { useSelector } from 'react-redux';
 import { UserStore } from "../store/user";
 import { useDispatch } from "react-redux";
-import Image1 from '../images/navbar/branchs/nashriyot.png';
-import Image2 from '../images/navbar/branchs/kataloglashtirish.png';
-import Image3 from '../images/navbar/branchs/service.png';
-import Image4 from '../images/navbar/branchs/electron.png';
-import Image5 from '../images/navbar/branchs/forign.png';
+import Image1 from '../images/navbar/branchs/nashriyot.webp';
+import Image2 from '../images/navbar/branchs/kataloglashtirish.webp';
+import Image3 from '../images/navbar/branchs/service.webp';
+import Image4 from '../images/navbar/branchs/electron.webp';
+import Image5 from '../images/navbar/branchs/forign.webp';
 
 
 import { toast } from 'react-toastify';
@@ -347,7 +347,7 @@ export default function Navbar() {
                                                     </ElectronTitle>
                                                 </ElectronItem>
                                             </Link>
-                                            <Link to={'/'} style={{color: '#000'}}>
+                                            <Link to={'/menuscripts'} style={{color: '#000'}}>
                                                 <ElectronItem>
                                                     <ElectronImg>
                                                         <h5>
@@ -502,7 +502,7 @@ export default function Navbar() {
                             <Link to={`/order-book/?Book_Title=&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=2&pageNumber=0&pageSize=12`}>
                                 <li>{t('MONOGRAPHS')}</li>
                             </Link>
-                            <Link to={`/`}>
+                            <Link to={`/menuscripts`}>
                                 <li>{t('MANUSCRIPTS')}</li>
                             </Link>
                             {/* <Link to='/'>
