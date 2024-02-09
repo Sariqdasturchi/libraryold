@@ -86,6 +86,7 @@ function App() {
               <Route path="/attendance" element={<Attendance />} />
               <Route path="/news" element={<News />} />
               <Route path="/posts" element={<Posts />} />
+              <Route path="/post/:id" element={<Posts />} />
               <Route path="/loader" element={<Loader />} />
               <Route path="/admin" element={<BackPage />} />
               <Route path="/admin-login" element={<BackPageLogin />} />

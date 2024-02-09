@@ -1,10 +1,9 @@
-import React, { useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import UserImage from '../images/user/219988.png'
 import BGImage from '../images/user/pxfuel.jpg'
 import styled from "styled-components";
 import { FaCheckCircle } from "react-icons/fa";
 import { useSelector } from "react-redux";
-import { MdOutlineAddPhotoAlternate } from "react-icons/md";
 import JoditEditor from 'jodit-react';
 import { useDropzone } from 'react-dropzone';
 import { Link } from "react-router-dom";
@@ -12,7 +11,13 @@ import PostImage from '../images/books/book.jpg';
 import Navbar from '../components/navbar';
 import Footer from '../components/footer';
 import { useTranslation } from "react-i18next";
-
+import UploadImg from "../components/uploadImage";
+import axios from "axios";
+import { TbPointFilled } from "react-icons/tb";
+import { MdEditSquare } from "react-icons/md";
+import { MdDelete } from "react-icons/md";
+import { toast } from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css';
 
 
 
@@ -22,16 +27,61 @@ const Profile = () => {
     const [item3, setItem3] = useState(false);
     const [item4, setItem4] = useState(false);
     const UserInformation = useSelector((user) => user?.user?.user?.user);
+    const postImageId = useSelector((imageId) => imageId?.uploadImage?.uploadImage);
     const [content, setContent] = useState('');
     const { t } = useTranslation();
+    const [createPostTitle, setCreatePostTitle] = useState('');
+    const editor = useRef(null);
+    const [createdPosts, setCreatedPosts] = useState([]);
+    localStorage.setItem('user_id', UserInformation?.id);
+    const [postDelete, setPostDelete] = useState(false);
+
+    function CreatePost() {
+        const formData = new FormData();
+
+        formData.append("Title", createPostTitle);
+        formData.append("Content", content);
+        formData.append("UserId", UserInformation?.id);
+        formData.append("CoverImageId", postImageId);
+
+        axios.post(`https://e-libraryrest.samdu.uz/api/Post`, formData)
+                .then(res => {
+                    toast.success("Postni yaratish muofiqiyatli bajarildi");
+                    setContent('');
+                    handle1();
+                })
+                .catch(err => {
+                    toast.error('Xatolik yuz berdi!');
+                })
+    }
 
 
+    function deletePost(itemId) {
+        axios.delete(`https://e-libraryrest.samdu.uz/api/Post/${itemId}`)
+            .then(res => {
+                toast.success("Postni o'chirish muofiqiyatli bajarildi");
+                setPostDelete(!postDelete)
+            })
+            .catch(err => {
+                toast.error('Xatolik yuz berdi!');
+            })
+    }
+
+
+    useEffect(() => {
+        axios.get(`https://e-libraryrest.samdu.uz/api/Post?UserId=${localStorage.getItem('user_id')}`)
+            .then(res => {
+                setCreatedPosts(res?.data?.result);
+            })
+            .catch(err => {
+                console.log(err)
+            })
+    }, [UserInformation?.id, postDelete])
 
 
     const onDrop = (acceptedFiles) => {
-        // Do something with the files
         console.log('Accepted Files:', acceptedFiles);
-      };
+    };
 
 
     const { getRootProps, getInputProps } = useDropzone({ onDrop });
@@ -43,7 +93,7 @@ const Profile = () => {
         // Jodit options/configuration goes here
         // For example:
         height: 300,
-      };
+    };
 
 
     function handle1() {
@@ -53,19 +103,19 @@ const Profile = () => {
         setItem4(false);
     }
 
-    // function handle2() {
-    //     setItem1(false);
-    //     setItem2(true);
-    //     setItem3(false);
-    //     setItem4(false);
-    // }
+    function handle2() {
+        setItem1(false);
+        setItem2(true);
+        setItem3(false);
+        setItem4(false);
+    }
 
-    // function handle3() {
-    //     setItem1(false);
-    //     setItem2(false);
-    //     setItem3(true);
-    //     setItem4(false);
-    // }
+    function handle3() {
+        setItem1(false);
+        setItem2(false);
+        setItem3(true);
+        setItem4(false);
+    }
 
     function handle4() {
         setItem1(false);
@@ -103,13 +153,19 @@ const Profile = () => {
                 </UserInfo>
                 <UserFunctions>
                     <UserFuncBUttons>
-                        <button style={{background: item1 ? 'green' : 'lightblue', color: item1 ? '#fff' : '#000'}} onClick={handle1}>{t('USER_INFORMATION')}</button>
-                        {/* <button style={{background: item2 ? 'green' : 'lightblue', color: item2 ? '#fff' : '#000'}} onClick={handle2}>Siz yaratgan postlar</button>
-                        <button style={{background: item3 ? 'green' : 'lightblue', color: item3 ? '#fff' : '#000'}} onClick={handle3}>Post yaratish</button> */}
-                        <button style={{background: item4 ? 'green' : 'lightblue', color: item4 ? '#fff' : '#000'}} onClick={handle4}>{t('ORDER_BOOKS_HEADER')}</button>
+                        <button style={{ background: item1 ? 'green' : 'lightblue', color: item1 ? '#fff' : '#000' }} onClick={handle1}>{t('USER_INFORMATION')}</button>
+                        {UserInformation?.role === 5 ?
+                            <>
+                                <button style={{ background: item2 ? 'green' : 'lightblue', color: item2 ? '#fff' : '#000' }} onClick={handle2}>Siz yaratgan postlar</button>
+                                <button style={{ background: item3 ? 'green' : 'lightblue', color: item3 ? '#fff' : '#000' }} onClick={handle3}>Post yaratish</button>
+                            </>
+                            :
+                            null
+                        }
+                        <button style={{ background: item4 ? 'green' : 'lightblue', color: item4 ? '#fff' : '#000' }} onClick={handle4}>{t('ORDER_BOOKS_HEADER')}</button>
                     </UserFuncBUttons>
                     <ActiveItems>
-                        {item1 && 
+                        {item1 &&
                             <AtiveItem>
                                 <UserInfoBox>
                                     <UserInfoHeader>
@@ -158,144 +214,67 @@ const Profile = () => {
                                     </UserInfoHeader>
                                     <UserInfoMain>
                                         <b>{t('NO_ORDER_BOOK')}</b>
-                                        {/* <div>
-                                            <b><TbPointFilled /> Chiziqli Algebra</b>
+                                        <div>
+                                            <b> <TbPointFilled />Chiziqli Algebra</b>
                                             <p>12/06/2023 - 12/19/2023</p>
-                                        </div> */}
+                                        </div>
                                     </UserInfoMain>
                                 </UserInfoBox>
                             </AtiveItem>
                         }
-                        {item2 && 
+                        {item2 &&
                             <AtiveItem>
                                 <PostGrid>
-                                    <PostItem>
-                                        <PostImageBox>
-                                            <img src={PostImage} alt="post_image" />
-                                        </PostImageBox>
-                                        <PostInformation>
-                                            <p>05/05/2024</p>
-                                            <h5>Post title</h5>
-                                            <Link to='/'>Batafsil...</Link>
-                                        </PostInformation>
-                                    </PostItem>
-                                    <PostItem>
-                                        <PostImageBox>
-                                            <img src={PostImage} alt="post_image" />
-                                        </PostImageBox>
-                                        <PostInformation>
-                                            <p>05/05/2024</p>
-                                            <h5>Post title</h5>
-                                            <Link to='/'>Batafsil...</Link>
-                                        </PostInformation>
-                                    </PostItem>
-                                    <PostItem>
-                                        <PostImageBox>
-                                            <img src={PostImage} alt="post_image" />
-                                        </PostImageBox>
-                                        <PostInformation>
-                                            <p>05/05/2024</p>
-                                            <h5>Post title</h5>
-                                            <Link to='/'>Batafsil...</Link>
-                                        </PostInformation>
-                                    </PostItem>
-                                    <PostItem>
-                                        <PostImageBox>
-                                            <img src={PostImage} alt="post_image" />
-                                        </PostImageBox>
-                                        <PostInformation>
-                                            <p>05/05/2024</p>
-                                            <h5>Post title</h5>
-                                            <Link to='/'>Batafsil...</Link>
-                                        </PostInformation>
-                                    </PostItem>
-                                    <PostItem>
-                                        <PostImageBox>
-                                            <img src={PostImage} alt="post_image" />
-                                        </PostImageBox>
-                                        <PostInformation>
-                                            <p>05/05/2024</p>
-                                            <h5>Post title</h5>
-                                            <Link to='/'>Batafsil...</Link>
-                                        </PostInformation>
-                                    </PostItem>
-                                    <PostItem>
-                                        <PostImageBox>
-                                            <img src={PostImage} alt="post_image" />
-                                        </PostImageBox>
-                                        <PostInformation>
-                                            <p>05/05/2024</p>
-                                            <h5>Post title</h5>
-                                            <Link to='/'>Batafsil...</Link>
-                                        </PostInformation>
-                                    </PostItem>
-                                    <PostItem>
-                                        <PostImageBox>
-                                            <img src={PostImage} alt="post_image" />
-                                        </PostImageBox>
-                                        <PostInformation>
-                                            <p>05/05/2024</p>
-                                            <h5>Post title</h5>
-                                            <Link to='/'>Batafsil...</Link>
-                                        </PostInformation>
-                                    </PostItem>
-                                    <PostItem>
-                                        <PostImageBox>
-                                            <img src={PostImage} alt="post_image" />
-                                        </PostImageBox>
-                                        <PostInformation>
-                                            <p>05/05/2024</p>
-                                            <h5>Post title</h5>
-                                            <Link to='/'>Batafsil...</Link>
-                                        </PostInformation>
-                                    </PostItem>
-                                    <PostItem>
-                                        <PostImageBox>
-                                            <img src={PostImage} alt="post_image" />
-                                        </PostImageBox>
-                                        <PostInformation>
-                                            <p>05/05/2024</p>
-                                            <h5>Post title</h5>
-                                            <Link to='/'>Batafsil...</Link>
-                                        </PostInformation>
-                                    </PostItem>
+                                    {createdPosts ?
+                                        createdPosts.map((item) => {
+                                            return (
+                                                <PostItem>
+                                                    <Link style={{ color: "#000" }} to={`/post/${item?.id}`}>
+                                                        <PostImageBox>
+                                                            <img src={'https://e-libraryrest.samdu.uz/' + item?.coverImage?.fileUrl} alt="post_image" />
+                                                        </PostImageBox>
+                                                        <PostInformation>
+                                                            <p>{new Date(item?.createdAt).toLocaleDateString()}</p>
+                                                            <h5>{item?.title}</h5>
+                                                        </PostInformation>
+                                                    </Link>
+                                                    <UpdateButton>
+                                                        <button onClick={() => {handle3()}}><MdEditSquare /></button>
+                                                    </UpdateButton>
+                                                    <DeleteButton>
+                                                        <button onClick={() => deletePost(item?.id)}><MdDelete /></button>
+                                                    </DeleteButton>
+                                                </PostItem>
+
+                                            )
+                                        })
+                                        :
+                                        <p>Yaratilgan postlar yuq</p>
+                                    }
                                 </PostGrid>
                             </AtiveItem>
                         }
-                        {item3 && 
+                        {item3 &&
                             <AtiveItem>
                                 <CreatePostContainer>
                                     <PostTitle>
-                                        <input type="text" placeholder="Post Sarlovhasi" />
+                                        <input onChange={(e) => setCreatePostTitle(e.target.value)} type="text" placeholder="Post Sarlovhasi" />
                                     </PostTitle>
-                                    <FrontImage>
-                                        <FrontImageBox {...getRootProps()}>
-                                            <MdOutlineAddPhotoAlternate {...getInputProps()} />
-                                        </FrontImageBox>
-                                        <FrontImageText>
-                                            <p>Rasmni yulash uchun surub olib keling yoki bosing</p>
-                                        </FrontImageText>
-                                    </FrontImage>
+                                    <UploadImg type='main' />
                                     <div className="jodit">
                                         <JoditEditor
+                                            ref={editor}
                                             value={content}
                                             onBlur={(newContent) => setContent(newContent)}
                                             config={config}
                                         />
                                     </div>
-                                    <FrontImage>
-                                        <FrontImageBox {...getRootProps()}>
-                                            <MdOutlineAddPhotoAlternate {...getInputProps()} />
-                                        </FrontImageBox>
-                                        <FrontImageText>
-                                            <p>Rasmni yulash uchun surub olib keling yoki bosing</p>
-                                        </FrontImageText>
-                                    </FrontImage>
-                                    <button>Post yaratish</button>
+                                    <UploadImg type='content' />
+                                    <button onClick={CreatePost}>Post yaratish</button>
                                 </CreatePostContainer>
                             </AtiveItem>
                         }
-                        {item4 && 
+                        {item4 &&
                             <AtiveItem>
                                 <OrderBookGrid>
                                     <OrderBookItem>
@@ -324,6 +303,38 @@ const Profile = () => {
         </div>
     )
 }
+
+
+const UpdateButton = styled.div`
+    button {
+        position: absolute;
+        top: 0;
+        right: 0;
+        border: none;
+        padding: 5px 8px;
+        border-bottom-left-radius: 5px;
+        background-color: green;
+        color: #fff;
+    }
+`
+
+const DeleteButton = styled.div`
+    button {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        border: none;
+        padding: 5px 8px;
+        border-top-right-radius: 5px;
+        box-shadow: rgba(0, 0, 0, 0.1);
+        background-color: red;
+        color: #fff;
+
+        svg {
+            font-size: 18px;
+        }
+    }
+`
 
 
 const UserInfo = styled.div`
@@ -523,41 +534,6 @@ const PostTitle = styled.div`
     }
 `
 
-const FrontImage = styled.div`
-    width: 100%;
-    height: 100px;
-    display: grid;
-    grid-template-columns: 1fr 8fr;
-    align-items: center;
-`
-
-const FrontImageBox = styled.div`
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 80px;
-    height: 80px;
-    background-color: #f2f2f2;
-    font-size: 32px;
-    border-radius: 10px;
-
-    svg {
-        display: block !important;
-        outline: none;
-    }
-`
-
-
-const FrontImageText = styled.div`
-    display: flex;
-    align-items: center;
-
-    p {
-        margin: 0;
-        padding: 0;
-    }
-`
-
 
 const PostGrid = styled.div`
     display: grid;
@@ -568,14 +544,16 @@ const PostGrid = styled.div`
 
 const PostItem = styled.div`
     width: 100%;
+    height: 300px;
     box-shadow: 1px 1px 4px 3px rgba(0, 0, 0, 0.1);
     border-radius: 10px;
     overflow: hidden;
+    position: relative;
 `
 
 const PostImageBox = styled.div`
     width: 100%;
-    height: 300px;
+    height: 180px;
     overflow: hidden;
 
     &:hover {
@@ -592,6 +570,7 @@ const PostImageBox = styled.div`
 
 const PostInformation = styled.div`
     width: 100%;
+    height: 100px;
     padding: 0 5px;
 
     p {
@@ -602,6 +581,11 @@ const PostInformation = styled.div`
     h5 {
         margin-top: 3px;
         font-size: 16px;
+    }
+
+    a {
+        position: absolute;
+        bottom: 5px;
     }
 `
 

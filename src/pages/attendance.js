@@ -33,21 +33,21 @@ const Attendance = () => {
                 setLoader(false);
             })
     }, [])
-
+    
     useEffect(() => {
+        let Input = document.getElementById('input_attendance');
         if(inputValue) {
             setLoader(true);
             axios.post(`https://e-libraryrest.samdu.uz/api/User/Attendance?query=${inputValue}&buildingId=${localStorage.getItem('bulding')}`)
                 .then(res => {
                     toast.success('Davomatingiz qabul qilindi');
+                    Input.value = '';
                     setLoader(false);
                 })
                 .catch(err => {
                     toast.error('Email yoki Hemis ID xato kiritildi!');
                     setLoader(false);
                 })
-        } else {
-            toast.error('Hemis ID yoki Email kiritilmadi!');
         }
     }, [access])
 
@@ -81,7 +81,7 @@ const Attendance = () => {
                                 </QRCodeBox>
                                 <div>
                                     <InputBox>
-                                        <input onChange={(e) => setInputValue(e.target.value)} type="text" placeholder={t('ATTENDANCE_INPUT')} />
+                                        <input id="input_attendance" onChange={(e) => setInputValue(e.target.value)} type="text" placeholder={t('ATTENDANCE_INPUT')} />
                                     </InputBox>
                                     <Functions>
                                         <button onClick={() => setAccess(!access)}>{t('CONFIRM')}</button>

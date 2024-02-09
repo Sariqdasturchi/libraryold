@@ -60,7 +60,7 @@ const Login = () => {
             })
             .catch(err => {
                 console.log(err);
-                setLoader(true);
+                setLoader(false);
                 toast.error('Tizimga kirishda xatolik bor!');
             })
     }
@@ -83,7 +83,7 @@ const Login = () => {
             })
             .catch(err => {
                 console.log(err);
-                setLoader(true);
+                setLoader(false);
                 toast.error('Tizimga kirishda xatolik bor!');
             })
     }
