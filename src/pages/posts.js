@@ -1,39 +1,57 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 import Navbar from "../components/navbar";
 import Footer from "../components/footer";
 import styled from "styled-components";
 import Header from "../components/header";
 import { Link } from "react-router-dom";
-import PostImage from '../images/books/book.jpg';
+import axios from "axios";
 
 
 
 const News = () => {
+    const [posts, setPosts] = useState([]);
+
+
+    useEffect(() => {
+        axios.get(`https://e-libraryrest.samdu.uz/api/Post`)
+            .then(res => {
+                setPosts(res?.data?.result)
+            })
+            .catch(err => {
+                console.log(err)
+            })
+    })
+
+
     return (
         <div>
             <div>
                 <Navbar />
             </div>
             <div className="container">
-                <Link style={{color: '#000'}} to='/single-post'>
                     <NewsBox>
                         <Header title={"Posts"} />
-                        <NewsItems>
-                            <NewsItem>
-                                <NewsItemImage>
-                                    <img src={PostImage} alt="news_image" />
-                                </NewsItemImage>
-                                <NewsInformationBox>
-                                    <p>News data</p>
-                                    <h5>News title</h5>
-                                    <Link to='/'>
-                                        Batafsil...
+                        {posts && posts.map((item) => {
+                            return (
+                                <NewsItems>
+                                    <Link style={{color: '#000'}} to={`/single-post/${item?.id}`}>
+                                        <NewsItem>
+                                            <NewsItemImage>
+                                                <img src={'https://e-libraryrest.samdu.uz/' + item?.coverImage?.fileUrl} alt="news_image" />
+                                            </NewsItemImage>
+                                            <NewsInformationBox>
+                                                <p>{new Date(item?.createdAt).toLocaleDateString()}</p>
+                                                <h5>{item?.title}</h5>
+                                                <Link to={`/single-post/${item?.id}`}>
+                                                    Batafsil...
+                                                </Link>
+                                            </NewsInformationBox>
+                                        </NewsItem>
                                     </Link>
-                                </NewsInformationBox>
-                            </NewsItem>
-                        </NewsItems>
+                                </NewsItems>
+                            )
+                        })}
                     </NewsBox>
-                </Link>
             </div>
             <div>
                 <Footer />
@@ -45,6 +63,10 @@ const News = () => {
 
 const NewsBox = styled.div`
     margin-top: 85px;
+
+    a {
+        display: inline-block;
+    }
 `
 
 const NewsItems = styled.div`
@@ -62,7 +84,7 @@ const NewsItem = styled.div`
 
 const NewsItemImage = styled.div`
     width: 100%;
-    height: 250px;
+    height: 200px;
     overflow: hidden;
     transition: all 0.5s;
 

@@ -9,7 +9,7 @@ import LoginHelper from '../components/login-helper';
 import Information from '../components/information';
 import Footer from '../components/footer';
 import Button from '../components/btn';
-// import Posts from '../components/posts';
+import Posts from '../components/posts';
 
 import { useTranslation } from 'react-i18next';
 
@@ -28,8 +28,8 @@ export default function Home() {
         <Category />
         <Books grid={4} pagination={'main'} size={12}/>
         <Button link={'/order-book'} name={t('MORE')} />
-        {/* <Posts />
-        <Button link={'/posts'} name={'Ko\'proq'} /> */}
+        <Posts />
+        <Button link={'/posts'} name={'Ko\'proq'} />
         <LoginHelper />
         <Information />
         <Footer />

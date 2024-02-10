@@ -1,19 +1,15 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import Slider from 'react-slick';
 import 'slick-carousel/slick/slick.css';
 import 'slick-carousel/slick/slick-theme.css';
 import './new.css'; // Create this CSS file for styling
 import Header from './header';
 import Fade from 'react-reveal';
-import slide1 from '../images/news/post-1.jpg';
-import slide2 from '../images/news/post-2.jpg';
-import slide3 from '../images/news/post-3.jpg';
-import slide4 from '../images/news/post-4.jpg';
-import slide5 from '../images/news/post-5.jpg';
-import slide6 from '../images/news/post-6.jpg';
-import slide7 from '../images/news/post-7.jpg';
 import styled from 'styled-components';
 import { Link } from 'react-router-dom';
+import axios from 'axios';
+import { IoCalendarOutline } from 'react-icons/io5';
+import { useTranslation } from 'react-i18next';
 
 const settings = {
     dots: true,
@@ -25,192 +21,72 @@ const settings = {
     autoplaySpeed: 3000,
     responsive: [
         {
-          breakpoint: 1024,
-          settings: {
-            slidesToShow: 3,
-            slidesToScroll: 1,
-          },
+            breakpoint: 1024,
+            settings: {
+                slidesToShow: 3,
+                slidesToScroll: 1,
+            },
         },
         {
-          breakpoint: 576,
-          settings: {
-            slidesToShow: 1,
-            slidesToScroll: 1,
-          },
+            breakpoint: 576,
+            settings: {
+                slidesToShow: 1,
+                slidesToScroll: 1,
+            },
         },
-      ],
+    ],
 };
 
 
 function SimpleSlider() {
+    const [posts, setPosts] = useState([]);
+    const { t } = useTranslation();
 
+
+    useEffect(() => {
+        axios.get(`https://e-libraryrest.samdu.uz/api/Post`)
+            .then(res => {
+                setPosts(res?.data?.result)
+            })
+            .catch(err => {
+                console.log(err)
+            })
+    })
 
     return (
         <News className='news mt-3 mb-3'>
             <div className="container">
                 <Header title={'Postlar'} />
                 <MySlider {...settings}>
-                    <Link to='single-news'>
-                        <SliderBox>
-                            <img src={slide1} alt={`Slide`} />
-                            <Link to='/single-post'>
-                                <SliderBoxTop>
-                                    <SliderBoxGrid>
-                                        <Fade left >
-                                            <SliderTimeBox>
-                                                <p>Time: 05/05/2005</p>
-                                            </SliderTimeBox>
-                                            <SliderMainBox>
-                                                <h5>Title</h5>
-                                                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Recusandae, similique.</p>
-                                            </SliderMainBox>
-                                            <SliderBoxLink>
-                                                <Link to='/single-post'>Batafsil</Link>
-                                            </SliderBoxLink>
-                                        </Fade>
-                                    </SliderBoxGrid>
-                                </SliderBoxTop>
-                            </Link>
-                        </SliderBox>
-                    </Link>
-                    <Link to='single-news'>
-                        <SliderBox>
-                            <img src={slide2} alt={`Slide`} />
-                            <Link to='/single-post'>
-                                <SliderBoxTop>
-                                    <SliderBoxGrid>
-                                        <Fade left >
-                                            <SliderTimeBox>
-                                                <p>Time: 05/05/2005</p>
-                                            </SliderTimeBox>
-                                            <SliderMainBox>
-                                                <h5>Title</h5>
-                                                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Recusandae, similique.</p>
-                                            </SliderMainBox>
-                                            <SliderBoxLink>
-                                                <Link to='/single-post'>Batafsil</Link>
-                                            </SliderBoxLink>
-                                        </Fade>
-                                    </SliderBoxGrid>
-                                </SliderBoxTop>
-                            </Link>
-                        </SliderBox>
-                    </Link>
-                    <Link to='single-news'>
-                        <SliderBox>
-                            <img src={slide3} alt={`Slide`} />
-                            <Link to='/single-post'>
-                                <SliderBoxTop>
-                                    <SliderBoxGrid>
-                                        <Fade left >
-                                            <SliderTimeBox>
-                                                <p>Time: 05/05/2005</p>
-                                            </SliderTimeBox>
-                                            <SliderMainBox>
-                                                <h5>Title</h5>
-                                                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Recusandae, similique.</p>
-                                            </SliderMainBox>
-                                            <SliderBoxLink>
-                                                <Link to='/single-post'>Batafsil</Link>
-                                            </SliderBoxLink>
-                                        </Fade>
-                                    </SliderBoxGrid>
-                                </SliderBoxTop>
-                            </Link>
-                        </SliderBox>
-                    </Link>
-                    <Link to='single-news'>
-                        <SliderBox>
-                            <img src={slide4} alt={`Slide`} />
-                            <Link to='/single-post'>
-                                <SliderBoxTop>
-                                    <SliderBoxGrid>
-                                        <Fade left >
-                                            <SliderTimeBox>
-                                                <p>Time: 05/05/2005</p>
-                                            </SliderTimeBox>
-                                            <SliderMainBox>
-                                                <h5>Title</h5>
-                                                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Recusandae, similique.</p>
-                                            </SliderMainBox>
-                                            <SliderBoxLink>
-                                                <Link to='/single-post'>Batafsil</Link>
-                                            </SliderBoxLink>
-                                        </Fade>
-                                    </SliderBoxGrid>
-                                </SliderBoxTop>
-                            </Link>
-                        </SliderBox>
-                    </Link>
-                    <Link to='single-news'>
-                        <SliderBox>
-                            <img src={slide5} alt={`Slide`} />
-                            <Link to='/single-post'>
-                                <SliderBoxTop>
-                                    <SliderBoxGrid>
-                                        <Fade left >
-                                            <SliderTimeBox>
-                                                <p>Time: 05/05/2005</p>
-                                            </SliderTimeBox>
-                                            <SliderMainBox>
-                                                <h5>Title</h5>
-                                                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Recusandae, similique.</p>
-                                            </SliderMainBox>
-                                            <SliderBoxLink>
-                                                <Link to='/single-post'>Batafsil</Link>
-                                            </SliderBoxLink>
-                                        </Fade>
-                                    </SliderBoxGrid>
-                                </SliderBoxTop>
-                            </Link>
-                        </SliderBox>
-                    </Link>
-                    <Link to='single-news'>
-                        <SliderBox>
-                            <img src={slide6} alt={`Slide`} />
-                            <Link to='/single-post'>
-                                <SliderBoxTop>
-                                    <SliderBoxGrid>
-                                        <Fade left >
-                                            <SliderTimeBox>
-                                                <p>Time: 05/05/2005</p>
-                                            </SliderTimeBox>
-                                            <SliderMainBox>
-                                                <h5>Title</h5>
-                                                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Recusandae, similique.</p>
-                                            </SliderMainBox>
-                                            <SliderBoxLink>
-                                                <Link to='/single-post'>Batafsil</Link>
-                                            </SliderBoxLink>
-                                        </Fade>
-                                    </SliderBoxGrid>
-                                </SliderBoxTop>
-                            </Link>
-                        </SliderBox>
-                    </Link>
-                    <Link to='single-news'>
-                        <SliderBox>
-                            <img src={slide7} alt={`Slide`} />
-                            <Link to='/single-post'>
-                                <SliderBoxTop>
-                                    <SliderBoxGrid>
-                                        <Fade left >
-                                            <SliderTimeBox>
-                                                <p>Time: 05/05/2005</p>
-                                            </SliderTimeBox>
-                                            <SliderMainBox>
-                                                <h5>Title</h5>
-                                                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Recusandae, similique.</p>
-                                            </SliderMainBox>
-                                            <SliderBoxLink>
-                                                <Link to='/single-post'>Batafsil</Link>
-                                            </SliderBoxLink>
-                                        </Fade>
-                                    </SliderBoxGrid>
-                                </SliderBoxTop>
-                            </Link>
-                        </SliderBox>
-                    </Link>
+                    <PostsGird>
+                        {posts && posts?.map((item) => {
+                            return (
+                                <Link to={`single-news/${item?.id}`}>
+                                    <SliderBox>
+                                        <img src={'https://e-libraryrest.samdu.uz/' + item?.coverImage?.originFileUrl} alt={`Slide`} />
+                                        <Link to={`single-post/${item?.id}`}>
+                                            <SliderBoxTop>
+                                                <SliderBoxGrid>
+                                                    <Fade left >
+                                                        <SliderTimeBox>
+                                                            <p><IoCalendarOutline /> {new Date(item?.createdAt).toLocaleDateString()}</p>
+                                                        </SliderTimeBox>
+                                                        <SliderMainBox>
+                                                            <h5>{item?.title}</h5>
+                                                        </SliderMainBox>
+                                                        <SliderBoxLink>
+                                                            <Link to={`single-news/${item?.id}`}>{t('BAT')}</Link>
+                                                        </SliderBoxLink>
+                                                    </Fade>
+                                                </SliderBoxGrid>
+                                            </SliderBoxTop>
+                                        </Link>
+                                    </SliderBox>
+                                </Link>
+                            )
+                        })
+                        }
+                    </PostsGird>
                 </MySlider>
             </div>
         </News>
@@ -226,6 +102,11 @@ const News = styled.div`
             list-style-type: none !important;
         }
     }
+`
+
+const PostsGird = styled.div`
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
 `
 
 const MySlider = styled(Slider)`

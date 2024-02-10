@@ -82,7 +82,7 @@ function App() {
               <Route path="/electronic-information" element={<ElectronicInformation />} />
               <Route path="/foreign-library" element={<ForeignLibrary />} />
               <Route path="/single-news/:id" element={<SingleNews />} />
-              <Route path="/single-post" element={<SinglePosts />} />
+              <Route path="/single-post/:id" element={<SinglePosts />} />
               <Route path="/attendance" element={<Attendance />} />
               <Route path="/news" element={<News />} />
               <Route path="/posts" element={<Posts />} />
