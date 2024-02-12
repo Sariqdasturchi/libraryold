@@ -5,22 +5,34 @@ import styled from "styled-components";
 import Header from "../components/header";
 import { Link } from "react-router-dom";
 import axios from "axios";
-
+import { IoCalendarOutline } from "react-icons/io5";
+import Loader from "./loader";
+// import Pagination from '@mui/material/Pagination';
+import { useTranslation } from "react-i18next";
 
 
 const News = () => {
     const [posts, setPosts] = useState([]);
+    const [loader, setLoader] = useState(false);
+    const { t } = useTranslation();
+
 
 
     useEffect(() => {
         axios.get(`https://e-libraryrest.samdu.uz/api/Post`)
             .then(res => {
                 setPosts(res?.data?.result)
+                setLoader(true);
             })
             .catch(err => {
-                console.log(err)
+                console.log(err);
+                setLoader(false);
             })
-    })
+    }, [])
+
+    // function paginationFunc(e, p) {
+    //     setPag(p - 1);
+    // }
 
 
     return (
@@ -29,29 +41,41 @@ const News = () => {
                 <Navbar />
             </div>
             <div className="container">
-                    <NewsBox>
-                        <Header title={"Posts"} />
-                        {posts && posts.map((item) => {
-                            return (
-                                <NewsItems>
-                                    <Link style={{color: '#000'}} to={`/single-post/${item?.id}`}>
+                <NewsBox>
+                    <Header title={t('POSTS')} />
+                    {loader ? 
+                        <NewsItems>
+                            {posts && posts.map((item) => {
+                                return (
+                                    <Link to={`/single-post/${item?.id}`} style={{color: '#000'}}>
                                         <NewsItem>
                                             <NewsItemImage>
-                                                <img src={'https://e-libraryrest.samdu.uz/' + item?.coverImage?.fileUrl} alt="news_image" />
+                                                <img src={'https://e-libraryrest.samdu.uz/' + item?.coverImage?.originFileUrl} alt="news_image" />
                                             </NewsItemImage>
                                             <NewsInformationBox>
-                                                <p>{new Date(item?.createdAt).toLocaleDateString()}</p>
+                                                <p><IoCalendarOutline /> {new Date(item?.createdAt).toLocaleDateString()}</p>
                                                 <h5>{item?.title}</h5>
                                                 <Link to={`/single-post/${item?.id}`}>
-                                                    Batafsil...
+                                                    {t('BAT')}
                                                 </Link>
                                             </NewsInformationBox>
                                         </NewsItem>
                                     </Link>
-                                </NewsItems>
-                            )
-                        })}
-                    </NewsBox>
+                                )
+                            })}
+                        </NewsItems>
+                        :
+                        <Loader />
+                    }
+                    {/* <PaginationBox>
+                        <Pagination
+                            onChange={paginationFunc}
+                            count={pagSize?.totalPages}
+                            variant="outlined"
+                            shape="rounded"
+                        />
+                    </PaginationBox> */}
+                </NewsBox>
             </div>
             <div>
                 <Footer />
@@ -63,16 +87,17 @@ const News = () => {
 
 const NewsBox = styled.div`
     margin-top: 85px;
-
-    a {
-        display: inline-block;
-    }
 `
 
 const NewsItems = styled.div`
     display: grid;
     grid-template-columns: repeat(6, 1fr);
     grid-gap: 10px;
+
+    @media (max-width: 576px) {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 10px;
+    }
 `
 
 const NewsItem = styled.div`
@@ -80,11 +105,13 @@ const NewsItem = styled.div`
     box-shadow: 1px 1px 4px 3px rgba(0, 0, 0, 0.1);
     border-radius: 10px;
     overflow: hidden;
+    position: relative;
+    min-height: 350px;
 `
 
 const NewsItemImage = styled.div`
     width: 100%;
-    height: 200px;
+    height: 150px;
     overflow: hidden;
     transition: all 0.5s;
 
@@ -108,16 +135,26 @@ const NewsInformationBox = styled.div`
     }
 
     h5 {
-        font-size: 16px;
+        font-size: 14px;
     }
 
     a {
+        position: absolute;
+        bottom: 5px;
         text-decoration: none;
         color: #000;
         font-size: 12px;
     }
 `
 
+const PaginationBox = styled.div`
+    margin-top: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+`
 
 
 export default News;

@@ -5,7 +5,7 @@ import { Link } from 'react-router-dom';
 import { BsFillInfoSquareFill } from "react-icons/bs";
 import { FaHistory } from "react-icons/fa";
 import { FaUserGraduate } from "react-icons/fa";
-import BulidingImage from '../images/navbar/section/buliding.avif';
+// import BulidingImage from '../images/navbar/section/buliding.avif';
 import { FaBookOpen } from "react-icons/fa6";
 import { GiBookshelf } from "react-icons/gi";
 import { SiGitbook } from "react-icons/si";
@@ -23,6 +23,7 @@ import Image2 from '../images/navbar/branchs/kataloglashtirish.webp';
 import Image3 from '../images/navbar/branchs/service.webp';
 import Image4 from '../images/navbar/branchs/electron.webp';
 import Image5 from '../images/navbar/branchs/forign.webp';
+// import BranchImage1 from '../images/navbar/branchs/branch-1.jpg'
 
 
 import { toast } from 'react-toastify';
@@ -173,7 +174,7 @@ export default function Navbar() {
                                         {t('SECTIONS')}
                                     </Link>
                                     <NavSectionChild>
-                                        <HeaderStyle style={{fontSize: '12px'}}>
+                                        {/* <HeaderStyle style={{fontSize: '12px'}}>
                                             <Header title={t('BRANCHS')} />
                                         </HeaderStyle>
                                         <Branches>
@@ -181,11 +182,11 @@ export default function Navbar() {
                                                 <BranchesItem>
                                                     <BranchesImg>
                                                         <h5>
-                                                            <img src={BulidingImage} alt='branches_image' />
+                                                            <img src={BranchImage1} alt='branches_image' />
                                                         </h5>
                                                     </BranchesImg>
                                                     <BranchesTitle>
-                                                        <p>Branche Name</p>
+                                                        <p>{t('BRANCH1_HEADER')}</p>
                                                     </BranchesTitle>
                                                 </BranchesItem>
                                             </Link>
@@ -201,31 +202,7 @@ export default function Navbar() {
                                                     </BranchesTitle>
                                                 </BranchesItem>
                                             </Link>
-                                            <Link style={{color: "#000"}} to='/branch-3'>
-                                                <BranchesItem>
-                                                    <BranchesImg>
-                                                        <h5>
-                                                            <img src={BulidingImage} alt='branches_image' />
-                                                        </h5>
-                                                    </BranchesImg>
-                                                    <BranchesTitle>
-                                                        <p>Branche Name</p>
-                                                    </BranchesTitle>
-                                                </BranchesItem>
-                                            </Link>
-                                            <Link style={{color: "#000"}} to='/branch-4'>
-                                                <BranchesItem>
-                                                    <BranchesImg>
-                                                        <h5>
-                                                            <img src={BulidingImage} alt='branches_image' />
-                                                        </h5>
-                                                    </BranchesImg>
-                                                    <BranchesTitle>
-                                                        <p>Branche Name</p>
-                                                    </BranchesTitle>
-                                                </BranchesItem>
-                                            </Link>
-                                        </Branches>
+                                        </Branches> */}
                                         <HeaderStyle>
                                             <Header title={t('SECTIONS')} />
                                         </HeaderStyle>
@@ -449,12 +426,6 @@ export default function Navbar() {
                                             <li>Branche name</li>
                                         </Link>
                                         <Link to='/branch-2'>
-                                            <li>Branche name</li>
-                                        </Link>
-                                        <Link to='/branch-3'>
-                                            <li>Branche name</li>
-                                        </Link>
-                                        <Link to='/branch-4'>
                                             <li>Branche name</li>
                                         </Link>
                                     </ul>
@@ -852,7 +823,7 @@ const NavSectionTitle = styled.div`
 const Branches = styled.div`
     width: 100%;
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     grid-gap: 10px;
     padding: 10px;
 `
