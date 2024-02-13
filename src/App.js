@@ -38,6 +38,7 @@ import ScrollToTop from "./components/scrollToTop";
 import BackPageLogin from "./pages/backPageLogin";
 import Branch1 from "./pages/branch1";
 import Menuscripts from "./pages/manuscripts";
+import SingleMenuScript from "./pages/single-menuscript";
 
 
 function App() {
@@ -95,6 +96,7 @@ function App() {
               <Route path="/branch-3" element={<Branch1 />} />
               <Route path="/branch-4" element={<Branch1 />} />
               <Route path="/menuscripts" element={<Menuscripts />} />
+              <Route path="/single-menuscript/:id" element={<SingleMenuScript />} />
               <Route path="*" element={<ErrorPage />} />
             </Routes>
           </BrowserRouter>

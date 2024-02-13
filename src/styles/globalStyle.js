@@ -168,6 +168,60 @@ const GlobalStyle = createGlobalStyle`
 #dark:checked~label svg.moon {
   display: block;
 }
+
+
+.slave-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  
+  .slave-left {
+    h3 {
+      text-transform: uppercase;
+    }
+  }
+
+  .slave-right {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+  }
+}
+
+.slave-single-header {
+  display: flex;
+  align-items: center;
+  min-height: 60px;
+  width: 100%;
+
+  h3 {
+    text-align: center;
+    width: 100%;
+  }
+}
+
+.slave-single-page-grid {
+  box-shadow: 1px 1px 10px 5px rgb(0 0 0 / 6%);
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  background-color: #fff;
+}
+
+.slave-single-page-item {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+
+  .slave-left {
+    b {
+      color: #0275d8;
+      text-transform: uppercase;
+    }
+  }
+}
+
+
+
+
 `
 
 export default GlobalStyle;
