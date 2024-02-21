@@ -67,8 +67,8 @@ export default function MainHeader() {
                             <MainHeaderButton>
                                 <button onClick={handleMainHeaderBtn} className='btn btn-success'>{t('ORDER_A_BOOK')} <i class='bx bx-right-arrow-alt'></i></button>
                                 <Link to='https://play.google.com/store/apps/details?id=com.companyname.samdu_books' style={{color: '#000'}}>
-                                </Link>
                                     <button className='btn border'><FaDownload style={{marginRight: "5px"}} /> {t('DOWNLOAD_APP')}</button>
+                                </Link>
                             </MainHeaderButton>
                         </MainHeaderLeft>
                     </div>
