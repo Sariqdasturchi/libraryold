@@ -205,6 +205,9 @@ const GlobalStyle = createGlobalStyle`
   border-radius: 10px;
   margin-bottom: 20px;
   background-color: #fff;
+  margin-bottom: 80px;
+  padding-left: 20px;
+  padding-right: 20px;
 }
 
 .slave-single-page-item {

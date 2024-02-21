@@ -8,7 +8,8 @@ import 'react-toastify/dist/ReactToastify.css';
 import QRCode from "react-qr-code";
 import { useTranslation } from "react-i18next";
 import Loader from "./loader";
-
+import { Link } from "react-router-dom";
+import { FaDownload } from "react-icons/fa";
 
 
 
@@ -78,6 +79,20 @@ const Attendance = () => {
                                         viewBox={`0 0 256 256`}
                                     />
                                     <p style={{textAlign: 'center'}}>{t('QRCODE')}</p>
+                                    
+                                    <br />
+                                    <br />
+                                    <br />
+                                    <br />
+                                    <br />
+
+                                    <QRCode
+                                        size={256}
+                                        style={{ height: "auto", maxWidth: "200px", width: "200px" }}
+                                        value={'https://play.google.com/store/apps/details?id=com.companyname.samdu_books'}
+                                        viewBox={`0 0 256 256`}
+                                    />
+                                    <p style={{textAlign: 'center'}}>{t('DOWNLOAD_APP')}</p>
                                 </QRCodeBox>
                                 <div>
                                     <InputBox>
@@ -207,5 +222,21 @@ const QRCodeBox = styled.div`
         margin-top: 10px;
     }
 `
+
+const DownlaodApp = styled.div`
+    margin-top: 100px;
+
+    a {
+        display: flex;
+        align-items: center;
+
+        svg {
+            color: green;
+            margin-right: 10px;
+            font-size: 22px;
+        }
+    }
+`
+
 
 export default Attendance;

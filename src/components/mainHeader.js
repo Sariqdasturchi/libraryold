@@ -3,9 +3,10 @@ import Fade, { Zoom } from 'react-reveal'
 import mainHeaderImg from '../images/main-header/2345127-removebg-preview.webp'
 import styled from 'styled-components'
 import { useTranslation } from 'react-i18next'
-import { useNavigate } from 'react-router-dom'
-import { toast } from 'react-toastify';
+import { Link, useNavigate } from 'react-router-dom'
 import 'react-toastify/dist/ReactToastify.css';
+import { FaDownload } from "react-icons/fa";
+
 
 
 
@@ -15,10 +16,6 @@ export default function MainHeader() {
 
     function handleMainHeaderBtn() {
         navigate(`/order-book`)
-    }
-
-    function handleMainHeaderMovie() {
-        toast.error('Video not found!');
     }
 
 
@@ -37,7 +34,9 @@ export default function MainHeader() {
                             </Fade>
                             <MainHeaderButton>
                                 <button onClick={handleMainHeaderBtn} style={{display: 'flex', justifyContent: 'space-between'}} className='btn btn-success'>{t('ORDER_A_BOOK')} <i class='bx bx-right-arrow-alt'></i></button>
-                                <button onClick={handleMainHeaderMovie} className='btn border'><i class='bx bx-play-circle' style={{fontSize: '22px'}}></i> {t('WATCH_VIDEO')}</button>
+                                <Link to='https://play.google.com/store/apps/details?id=com.companyname.samdu_books' style={{color: '#000'}}>
+                                    <button className='btn border'><FaDownload style={{marginRight: "5px"}} /> {t('DOWNLOAD_APP')}</button>
+                                </Link>
                             </MainHeaderButton>
                         </div>
                         <div>
@@ -67,7 +66,9 @@ export default function MainHeader() {
                             </Fade>
                             <MainHeaderButton>
                                 <button onClick={handleMainHeaderBtn} className='btn btn-success'>{t('ORDER_A_BOOK')} <i class='bx bx-right-arrow-alt'></i></button>
-                                <button onClick={handleMainHeaderMovie} className='btn border'><i class='bx bx-play-circle' style={{fontSize: '22px'}}></i> {t('WATCH_VIDEO')}</button>
+                                <Link to='https://play.google.com/store/apps/details?id=com.companyname.samdu_books' style={{color: '#000'}}>
+                                </Link>
+                                    <button className='btn border'><FaDownload style={{marginRight: "5px"}} /> {t('DOWNLOAD_APP')}</button>
                             </MainHeaderButton>
                         </MainHeaderLeft>
                     </div>
@@ -153,6 +154,10 @@ const MainHeaderButton = styled.div`
         button {
             padding: 3px 5px;
             font-size: 8px;
+        }
+
+        a {
+            width: max-content;
         }
     }
 `

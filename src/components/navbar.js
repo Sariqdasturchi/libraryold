@@ -5,7 +5,7 @@ import { Link } from 'react-router-dom';
 import { BsFillInfoSquareFill } from "react-icons/bs";
 import { FaHistory } from "react-icons/fa";
 import { FaUserGraduate } from "react-icons/fa";
-// import BulidingImage from '../images/navbar/section/buliding.avif';
+import BulidingImage from '../images/navbar/section/buliding.avif';
 import { FaBookOpen } from "react-icons/fa6";
 import { GiBookshelf } from "react-icons/gi";
 import { SiGitbook } from "react-icons/si";
@@ -23,7 +23,7 @@ import Image2 from '../images/navbar/branchs/kataloglashtirish.webp';
 import Image3 from '../images/navbar/branchs/service.webp';
 import Image4 from '../images/navbar/branchs/electron.webp';
 import Image5 from '../images/navbar/branchs/forign.webp';
-// import BranchImage1 from '../images/navbar/branchs/branch-1.jpg'
+import BranchImage1 from '../images/navbar/branchs/branch-1.jpg'
 
 
 import { toast } from 'react-toastify';
@@ -174,7 +174,7 @@ export default function Navbar() {
                                         {t('SECTIONS')}
                                     </Link>
                                     <NavSectionChild>
-                                        {/* <HeaderStyle style={{fontSize: '12px'}}>
+                                        <HeaderStyle style={{fontSize: '12px'}}>
                                             <Header title={t('BRANCHS')} />
                                         </HeaderStyle>
                                         <Branches>
@@ -202,7 +202,7 @@ export default function Navbar() {
                                                     </BranchesTitle>
                                                 </BranchesItem>
                                             </Link>
-                                        </Branches> */}
+                                        </Branches>
                                         <HeaderStyle>
                                             <Header title={t('SECTIONS')} />
                                         </HeaderStyle>

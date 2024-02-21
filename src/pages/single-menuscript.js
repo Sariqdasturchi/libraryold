@@ -135,7 +135,13 @@ const SingleMenuScript = () => {
 }
 
 const SingleMenuScriptBox = styled.div`
-    margin-top: 85px;
+    margin-top: 125px;
+
+    h1 {
+        font-size: 30px;
+        text-align: center;
+        margin-bottom: 40px;
+    }
 `
 
 

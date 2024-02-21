@@ -6,7 +6,7 @@
     "ENTER": "Kirish",
     "EXIT": "Chiqish",
     "PROFILE": "Profil",
-    "WATCH_VIDEO": "Vedioni kurish",
+    "WATCH_VIDEO": "Videoni kurish",
     "MORE": "Ko'proq",
     "CATEGORY": "Kategoriyalar",
     "BOOKS1": "Kitoblar",
@@ -102,9 +102,10 @@
     "NEWS": "Yangiliklar",
 
     "ATTENDANCE_HEADER": "Sharof Rashidov nomidagi Samarqand davlat universiteti axborot-resurs bosh markazi",
-    "QRCODE": "Davomatdan o'tish uchun QR Code ni skanerlang",
+    "QRCODE": "Davomatdan o'tish uchun mobile ilova orqali QR Code ni skanerlang",
     "ATTENDANCE_INPUT": "Hemis ID yoki Email pochtangizni kiriting...",
     "CONFIRM": "Tasdiqlash",
+    "DOWNLOAD_APP": "Mobile ilovani yulab olish",
 
 
     "CENTER_ABOUT": "Markaz Haqida",

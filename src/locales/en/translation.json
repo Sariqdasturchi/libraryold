@@ -98,9 +98,10 @@
     "ABSTRACT": "Abstract",
 
     "ATTENDANCE_HEADER": "Main Information Resource Center of Samarkand State University named after Sharof Rashidov",
-    "QRCODE": "Scan the QR Code to proceed",
+    "QRCODE": "Scan the QR Code through the mobile app to check-in",
     "ATTENDANCE_INPUT": "Enter your Hemis ID or Email...",
     "CONFIRM": "Confirmation",
+    "DOWNLOAD_APP": "Download mobile application",
 
 
     "CENTER_ABOUT": "About the Center",

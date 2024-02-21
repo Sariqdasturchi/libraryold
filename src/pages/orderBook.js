@@ -55,12 +55,12 @@ const OrderBook = () => {
                                     <h2>{t('ORDER_BOOK_SEARCH_HEADER')}</h2>
                                 </OrderBookHeaderSearchTitle>
                                 <OrderBookHeaderSearchForms>
-                                    <select>
+                                    {/* <select>
                                         <option>Art</option>
                                     </select>
                                     <select>
                                         <option>Year</option>
-                                    </select>
+                                    </select> */}
                                     <input onChange={(e) => setBookName(e.target.value)} type="text" placeholder="Search..." />
                                     <button onClick={handleSort}><IoSearchOutline /></button>
                                 </OrderBookHeaderSearchForms>
@@ -83,7 +83,6 @@ const OrderBook = () => {
                                             <button onClick={() => setCategory(4)} data-aos="fade-right" data-aos-delay={50}>{t('ARTICLES')}</button>
                                             <button onClick={() => setCategory(3)} data-aos="fade-right" data-aos-delay={100}>{t('DISSERTATIONS')}</button>
                                             <button onClick={() => setCategory(2)} data-aos="fade-right" data-aos-delay={150}>{t('MONOGRAPHS')}</button>
-                                            <button onClick={() => setCategory(1)} data-aos="fade-right" data-aos-delay={200}>{t('MANUSCRIPTS')}</button>
                                         </BookNavItems>
                                     }
                                     <button onClick={() => setSortDropDown(!sortDropDown)}>
@@ -149,7 +148,7 @@ const OrderBookHeaderSearchTitle = styled.div`
 
 const OrderBookHeaderSearchForms = styled.div`
     display: grid;
-    grid-template-columns: 1fr 1fr 4fr 0.5fr;
+    grid-template-columns: 4fr 0.5fr;
 
     select {
         padding: 10px 10px;
@@ -160,6 +159,7 @@ const OrderBookHeaderSearchForms = styled.div`
     input {
         border: none;
         outline: none;
+        padding: 10px;
         padding-left: 10px;
         font-size: 14px;
     }
