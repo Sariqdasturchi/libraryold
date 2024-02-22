@@ -174,7 +174,7 @@ export default function Navbar() {
                                         {t('SECTIONS')}
                                     </Link>
                                     <NavSectionChild>
-                                        <HeaderStyle style={{fontSize: '12px'}}>
+                                        {/* <HeaderStyle style={{fontSize: '12px'}}>
                                             <Header title={t('BRANCHS')} />
                                         </HeaderStyle>
                                         <Branches>
@@ -202,7 +202,7 @@ export default function Navbar() {
                                                     </BranchesTitle>
                                                 </BranchesItem>
                                             </Link>
-                                        </Branches>
+                                        </Branches> */}
                                         <HeaderStyle>
                                             <Header title={t('SECTIONS')} />
                                         </HeaderStyle>
