@@ -61,7 +61,7 @@
     "BOOK": "kitoblar",
     "MAP": "Xaritani ko'rish",
 
-    "ORDER_BOOK_SEARCH_HEADER": "Kitoblarni nomi buyicha izlash",
+    "ORDER_BOOK_SEARCH_HEADER": "Kitoblarni nomi bo'yicha izlash",
 
 
     "ISBN": "ISBN",
@@ -105,7 +105,7 @@
     "QRCODE": "Davomatdan o'tish uchun mobile ilova orqali QR Code ni skanerlang",
     "ATTENDANCE_INPUT": "Hemis ID yoki Email pochtangizni kiriting...",
     "CONFIRM": "Tasdiqlash",
-    "DOWNLOAD_APP": "Mobile ilovani yulab olish",
+    "DOWNLOAD_APP": "Mobil ilovani yuklab olish",
 
 
     "CENTER_ABOUT": "Markaz Haqida",
