@@ -31,7 +31,7 @@ const Category = () => {
     }
 
     function handleCategory4() {
-        navigate(`/`)
+        navigate(`/menuscripts`)
     }
 
 

@@ -21,6 +21,8 @@ const SingleMenuScript = () => {
             })
     }, [])
 
+    console.log(sinleSlave);
+
 
 
     return (
@@ -35,7 +37,7 @@ const SingleMenuScript = () => {
                                 <b>Asarning nomi</b>
                             </div>
                             <div className='slave-right'>
-                                <p>{sinleSlave.work_name}</p>
+                                <p>{sinleSlave?.work_name}</p>
                             </div>
                         </div>
                         <div className='slave-single-page-item'>
@@ -43,7 +45,7 @@ const SingleMenuScript = () => {
                                 <b>Muallifi</b>
                             </div>
                             <div className='slave-right'>
-                                <p>{sinleSlave.author}</p>
+                                <p>{sinleSlave?.author}</p>
                             </div>
                         </div>
                         <div className='slave-single-page-item'>
@@ -51,7 +53,7 @@ const SingleMenuScript = () => {
                                 <b>Xattot</b>
                             </div>
                             <div className='slave-right'>
-                                <p>{'-'}</p>
+                                <p>{sinleSlave?.calligrapher}</p>
                             </div>
                         </div>
                         <div className='slave-single-page-item'>
@@ -59,7 +61,7 @@ const SingleMenuScript = () => {
                                 <b>Mavzusi</b>
                             </div>
                             <div className='slave-right'>
-                                <p>{'-'}</p>
+                                <p>{sinleSlave?.subject}</p>
                             </div>
                         </div>
                         <div className='slave-single-page-item'>
@@ -75,7 +77,7 @@ const SingleMenuScript = () => {
                                 <b>Ko'chirilgan yoki yozilgan sanasi</b>
                             </div>
                             <div className='slave-right'>
-                                <p>{() => new Date(sinleSlave.lastUpdated_At)}</p>
+                                <p>{sinleSlave?.date_write}</p>
                             </div>
                         </div>
                         <div className='slave-single-page-item'>
@@ -83,7 +85,7 @@ const SingleMenuScript = () => {
                                 <b>Holati</b>
                             </div>
                             <div className='slave-right'>
-                                <p>{sinleSlave.description}</p>
+                                <p>{sinleSlave?.status}</p>
                             </div>
                         </div>
                         <div className='slave-single-page-item'>
@@ -91,7 +93,7 @@ const SingleMenuScript = () => {
                                 <b>O'lchami</b>
                             </div>
                             <div className='slave-right'>
-                                <p>{'-'}</p>
+                                <p>{sinleSlave?.size}</p>
                             </div>
                         </div>
                         <div className='slave-single-page-item'>
@@ -104,18 +106,10 @@ const SingleMenuScript = () => {
                         </div>
                         <div className='slave-single-page-item'>
                             <div className='slave-left'>
-                                <b>Shakli</b>
-                            </div>
-                            <div className='slave-right'>
-                                <p>{'-'}</p>
-                            </div>
-                        </div>
-                        <div className='slave-single-page-item'>
-                            <div className='slave-left'>
                                 <b>Saqlanish joyi</b>
                             </div>
                             <div className='slave-right'>
-                                <p>{'-'}</p>
+                                <p>{sinleSlave?.place_saved}</p>
                             </div>
                         </div>
                         <div className='slave-single-page-item'>
@@ -123,7 +117,7 @@ const SingleMenuScript = () => {
                                 <b>Qo'shimcha ma'lumot</b>
                             </div>
                             <div className='slave-right'>
-                                <p>{'-'}</p>
+                                <p>{sinleSlave?.description ? sinleSlave?.description : "-"}</p>
                             </div>
                         </div>
                     </div>

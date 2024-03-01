@@ -34,6 +34,9 @@ const CenterHistory = () => {
                         <Text delay={500} content={t('CENTER_HISTORY11')} />
                         <Text delay={550} content={t('CENTER_HISTORY12')} />
                         <Text delay={600} content={t('CENTER_HISTORY13')} />
+                        <Text delay={650} content={t('CENTER_HISTORY14')} />
+                        <Text delay={700} content={t('CENTER_HISTORY15')} />
+                        <Text delay={750} content={t('CENTER_HISTORY16')} />
                     </CenterHistoryMain>
                 </CenterHistorySection>
             </div>

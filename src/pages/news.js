@@ -17,20 +17,21 @@ const News = () => {
     const [pagSize, setPagSize] = useState(1);
     const [pag, setPag] = useState(0);
     const { t } = useTranslation();
-    const [language, setLanguage] = useState(0)
+    const [language, setLanguage] = useState(0);
+    const [langs, setLangs] = useState(localStorage.getItem('lang'));
 
 
     useEffect(() => {
-        if(localStorage.getItem('lang') === 'uzb') {
+        if(langs === 'uzb') {
             setLanguage(0);
         }
-        if(localStorage.getItem('lang') === 'rus') {
+        if(langs === 'rus') {
             setLanguage(2);
         }
-        if(localStorage.getItem('lang') === 'en') {
+        if(langs === 'en') {
             setLanguage(1);
         }
-    }, [localStorage.getItem('lang')])
+    }, [langs])
 
 
 
