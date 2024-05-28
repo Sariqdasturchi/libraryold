@@ -97,7 +97,7 @@ function App() {
               <Route path="/branch-3" element={<Branch1 />} />
               <Route path="/branch-4" element={<Branch1 />} />
               <Route path="/menuscripts" element={<Menuscripts />} />
-              <Route path="/partners" element={<Partners />} />
+              <Route path="/internationalbase" element={<Partners />} />
               <Route path="/single-menuscript/:id" element={<SingleMenuScript />} />
               <Route path="*" element={<ErrorPage />} />
             </Routes>

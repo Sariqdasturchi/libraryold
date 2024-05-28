@@ -336,7 +336,7 @@ export default function Navbar() {
                                                     </ElectronTitle>
                                                 </ElectronItem>
                                             </Link>
-                                            <Link to={'/partners'} style={{color: '#000'}}>
+                                            <Link to={'/internationalbase'} style={{color: '#000'}}>
                                                 <ElectronItem>
                                                     <ElectronImg>
                                                         <h5>
@@ -487,6 +487,9 @@ export default function Navbar() {
                             </Link>
                             <Link to={`/menuscripts`}>
                                 <li>{t('MANUSCRIPTS')}</li>
+                            </Link>
+                            <Link to={`/internationalbase`}>
+                                <li>{t('PARTNERS')}</li>
                             </Link>
                             {/* <Link to='/'>
                                 <li>Postlar</li>

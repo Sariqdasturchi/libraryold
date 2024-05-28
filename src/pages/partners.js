@@ -18,6 +18,7 @@ import Paper from '@mui/material/Paper';
 // MUI Pagination
 import Pagination from '@mui/material/Pagination';
 import Stack from '@mui/material/Stack';
+import { useTranslation } from "react-i18next";
 
 const StyledTableCell = styled(TableCell)(({ theme }) => ({
     [`&.${tableCellClasses.head}`]: {
@@ -96,7 +97,7 @@ const data = [
 
 
 const Partners = () => {
-
+    const { t } = useTranslation();
 
 
 
@@ -105,12 +106,12 @@ const Partners = () => {
             <Navbar />
             <div className="container">
                 <MenuscriptsBox>
-                    <h3>Qo'lyozmalar</h3>
+                    <h3>{t('PARTNERS')}</h3>
                     <TableContainer component={Paper}>
                         <Table sx={{ minWidth: 700 }} aria-label="customized table">
                             <TableHead>
                                 <TableRow>
-                                    <StyledTableCell>№</StyledTableCell>
+                                    {/* <StyledTableCell>№</StyledTableCell> */}
                                     <StyledTableCell align="left">Nomi</StyledTableCell>
                                     <StyledTableCell align="left">Manzili</StyledTableCell>
                                 </TableRow>
@@ -118,10 +119,10 @@ const Partners = () => {
                             <TableBody>
                                 {data.map((row, index) => (
                                     <StyledTableRow key={index}>
-                                        <StyledTableCell component="th" scope="row">
+                                        {/* <StyledTableCell component="th" scope="row">
                                             {++index}
-                                        </StyledTableCell>
-                                        <StyledTableCell align="left">{row.label}</StyledTableCell>
+                                        </StyledTableCell> */}
+                                        <StyledTableCell align="left"><h5>{row.label}</h5></StyledTableCell>
                                         <StyledTableCell align="left">
                                             {row.urls.map((url, index)=>(
                                                 <><Link to={url} key={index}>{url}</Link><br/></>
