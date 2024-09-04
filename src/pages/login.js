@@ -21,6 +21,7 @@ import axios from "axios";
 import { toast } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 import Loader from "./loader";
+import axiosInstance from "../api/axios";
 
 let LOGIN = {
     login: '',
@@ -50,7 +51,7 @@ const Login = () => {
         LOGIN.login = emailLogin;
         LOGIN.password = emailPassword;
 
-        axios.post('https://e-libraryrest.samdu.uz/api/User/Login', LOGIN)
+        axiosInstance.post('/api/user/loginwithemail', LOGIN)
             .then(res => {
                 dispatch(UserStore(res.data.result));
                 localStorage.setItem('token', res.data.result.access_token);
@@ -73,7 +74,7 @@ const Login = () => {
         LOGIN.login = emailLogin;
         LOGIN.password = emailPassword;
 
-        axios.post('https://e-libraryrest.samdu.uz/api/User/LoginWithHemis', LOGIN)
+        axiosInstance.post('/api/user/loginwithhemis', LOGIN)
             .then(res => {
                 dispatch(UserStore(res.data.result));
                 localStorage.setItem('token', res.data.result.access_token)

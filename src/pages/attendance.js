@@ -10,6 +10,7 @@ import { useTranslation } from "react-i18next";
 import Loader from "./loader";
 import { Link } from "react-router-dom";
 import { FaDownload } from "react-icons/fa";
+import axiosInstance from "../api/axios";
 
 
 
@@ -25,7 +26,7 @@ const Attendance = () => {
 
     useEffect(() => {
         setLoader(true);
-        axios.get(`https://e-libraryrest.samdu.uz/api/Building`)
+        axiosInstance.get(`/api/Building`)
             .then(res => {
                 setLoader(false);
             })
@@ -39,7 +40,7 @@ const Attendance = () => {
         let Input = document.getElementById('input_attendance');
         if(inputValue) {
             setLoader(true);
-            axios.post(`https://e-libraryrest.samdu.uz/api/User/Attendance?query=${inputValue}&buildingId=${localStorage.getItem('bulding')}`)
+            axiosInstance.post(`/api/User/Attendance?query=${inputValue}&buildingId=${localStorage.getItem('bulding')}`)
                 .then(res => {
                     toast.success('Davomatingiz qabul qilindi');
                     Input.value = '';

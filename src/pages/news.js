@@ -9,6 +9,7 @@ import { IoCalendarOutline } from "react-icons/io5";
 import Loader from "./loader";
 import Pagination from '@mui/material/Pagination';
 import { useTranslation } from "react-i18next";
+import axiosInstance from "../api/axios";
 
 
 const News = () => {
@@ -36,7 +37,7 @@ const News = () => {
 
 
     useEffect(() => {
-        axios.get(`https://e-libraryrest.samdu.uz/api/News?pageNumber=${pag}&pageSize=${10}`)
+        axiosInstance.get(`/api/News?pageNumber=${pag}&pageSize=${10}`)
             .then(res => {
                 setNews(res?.data?.result?.items)
                 setPagSize(res?.data?.result)

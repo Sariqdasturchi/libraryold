@@ -39,24 +39,24 @@ const SingleBookAppBar = () => {
 
 
     function handleFilter() {
-        navigate(`/order-book/?Book_Title=${bookNameState}&tag=${bookTagState}&Book_Author=${bookAuthorState}&Publisher=${publisherNameState}&UDK=${UDKNameState}&ISBN_No=${UDKNameState}&Book_Inventory_No=${ISBNNumberState}&Publish_Date=${publisherDateState}&Category=${1}&pageNumber=${number}&pageSize=${pages}`);
+        navigate(`/order-book/?title=${bookNameState}&tag=${bookTagState}&Book_Author=${bookAuthorState}&Publisher=${publisherNameState}&UDK=${UDKNameState}&ISBN_No=${UDKNameState}&Book_Inventory_No=${ISBNNumberState}&Publish_Date=${publisherDateState}&Category=${1}&pageNumber=${number}&pageSize=${pages}`);
     }
 
 
     function handleCategory1() {
-        navigate(`/order-book/?Book_Title=${bookNameState}&tag=${bookTagState}&Book_Author=${bookAuthorState}&Publisher=${publisherNameState}&UDK=${UDKNameState}&ISBN_No=${UDKNameState}&Book_Inventory_No=${ISBNNumberState}&Publish_Date=${publisherDateState}&Category=${1}&pageNumber=${number}&pageSize=${pages}`);
+        navigate(`/order-book/?title=${bookNameState}&tag=${bookTagState}&Book_Author=${bookAuthorState}&Publisher=${publisherNameState}&UDK=${UDKNameState}&ISBN_No=${UDKNameState}&Book_Inventory_No=${ISBNNumberState}&Publish_Date=${publisherDateState}&Category=${1}&pageNumber=${number}&pageSize=${pages}`);
     }
 
     function handleCategory2() {
-        navigate(`/order-book/?Book_Title=${bookNameState}&tag=${bookTagState}&Book_Author=${bookAuthorState}&Publisher=${publisherNameState}&UDK=${UDKNameState}&ISBN_No=${UDKNameState}&Book_Inventory_No=${ISBNNumberState}&Publish_Date=${publisherDateState}&Category=${4}&pageNumber=${number}&pageSize=${pages}`);
+        navigate(`/order-book/?title=${bookNameState}&tag=${bookTagState}&Book_Author=${bookAuthorState}&Publisher=${publisherNameState}&UDK=${UDKNameState}&ISBN_No=${UDKNameState}&Book_Inventory_No=${ISBNNumberState}&Publish_Date=${publisherDateState}&Category=${4}&pageNumber=${number}&pageSize=${pages}`);
     }
 
     function handleCategory3() {
-        navigate(`/order-book/?Book_Title=${bookNameState}&tag=${bookTagState}&Book_Author=${bookAuthorState}&Publisher=${publisherNameState}&UDK=${UDKNameState}&ISBN_No=${UDKNameState}&Book_Inventory_No=${ISBNNumberState}&Publish_Date=${publisherDateState}&Category=${3}&pageNumber=${number}&pageSize=${pages}`);
+        navigate(`/order-book/?title=${bookNameState}&tag=${bookTagState}&Book_Author=${bookAuthorState}&Publisher=${publisherNameState}&UDK=${UDKNameState}&ISBN_No=${UDKNameState}&Book_Inventory_No=${ISBNNumberState}&Publish_Date=${publisherDateState}&Category=${3}&pageNumber=${number}&pageSize=${pages}`);
     }
 
     function handleCategory4() {
-        navigate(`/order-book/?Book_Title=${bookNameState}&tag=${bookTagState}&Book_Author=${bookAuthorState}&Publisher=${publisherNameState}&UDK=${UDKNameState}&ISBN_No=${UDKNameState}&Book_Inventory_No=${ISBNNumberState}&Publish_Date=${publisherDateState}&Category=${2}&pageNumber=${number}&pageSize=${pages}`);
+        navigate(`/order-book/?title=${bookNameState}&tag=${bookTagState}&Book_Author=${bookAuthorState}&Publisher=${publisherNameState}&UDK=${UDKNameState}&ISBN_No=${UDKNameState}&Book_Inventory_No=${ISBNNumberState}&Publish_Date=${publisherDateState}&Category=${2}&pageNumber=${number}&pageSize=${pages}`);
     }
 
     function handleCategory5() {

@@ -9,6 +9,7 @@ import { IoCalendarOutline } from "react-icons/io5";
 import Loader from "./loader";
 // import Pagination from '@mui/material/Pagination';
 import { useTranslation } from "react-i18next";
+import axiosInstance from "../api/axios";
 
 
 const News = () => {
@@ -19,7 +20,7 @@ const News = () => {
 
 
     useEffect(() => {
-        axios.get(`https://e-libraryrest.samdu.uz/api/Post`)
+        axiosInstance.get(`/api/Post`)
             .then(res => {
                 setPosts(res?.data?.result)
                 setLoader(true);

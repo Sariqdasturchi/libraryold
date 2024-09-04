@@ -11,6 +11,7 @@ import axios from 'axios';
 import { IoCalendarOutline } from 'react-icons/io5';
 import Loader from '../pages/loader';
 import { useTranslation } from 'react-i18next';
+import axiosInstance from '../api/axios';
 
 
 
@@ -49,7 +50,7 @@ function SimpleSlider() {
 
 
     useEffect(() => {
-        axios.get(`https://e-libraryrest.samdu.uz/api/Post`)
+        axiosInstance.get(`/api/Post`)
             .then(res => {
                 setPosts(res?.data?.result);
                 setLoader(true);
@@ -68,7 +69,7 @@ function SimpleSlider() {
                 <Header title={t('POSTS')} />
                 {loader ? 
                     <MySlider {...settings}>
-                        {posts && posts?.map((item) => {
+                        {posts?.items && posts?.items?.map((item) => {
                                 return (
                                     <Link to={`single-post/${item?.id}`}>
                                         <SliderBox>

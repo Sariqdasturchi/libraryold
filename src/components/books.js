@@ -13,6 +13,7 @@ import { useDispatch, useSelector } from "react-redux";
 import Loader from '../pages/loader';
 import Pagination from '@mui/material/Pagination';
 import { useTranslation } from "react-i18next";
+import axiosInstance from "../api/axios";
 
 
 
@@ -26,7 +27,7 @@ const Books = (props) => {
     const [pageNumber, setPageNumber] = useState(0);
     const { t } = useTranslation();
 
-    const BookName = searchParams.get('Book_Title');
+    const BookName = searchParams.get('title');
     const BookTag = searchParams.get('tag')
     const BookAuthor = searchParams.get('Book_Author');
     const BookPublisher = searchParams.get('Publisher');
@@ -48,7 +49,7 @@ const Books = (props) => {
     `
 
     useEffect(() => {
-        axios.get(`/api/Book?Category=1&pageNumber=0&pageSize=${props?.size}`)
+        axiosInstance.get(`/api/Book?Category=1&pageNumber=0&pageSize=${props?.size}`)
             .then(res => {
                 dispatch(BooksStore(res?.data?.result))
                 setLoader(true)
@@ -61,7 +62,7 @@ const Books = (props) => {
 
     useEffect(() => {
         setLoader(false)
-        axios.get(`/api/Book/Filter?Book_Title=${BookName}&tag=${BookTag}&Book_Author=${BookAuthor}&Publisher=${BookPublisher}&UDK=${BookUDK}&ISBN_No=${BookISBNNumber}&Book_Inventory_No=&Publish_Date=${BookPublisherDate}&Category=${BookCategory}&pageNumber=${pageNumber}&pageSize=${props?.size}`)
+        axiosInstance.get(`/api/Book?Title=${BookName}&tag=${BookTag}&Book_Author=${BookAuthor}&Publisher=${BookPublisher}&UDK=${BookUDK}&ISBN_No=${BookISBNNumber}&Book_Inventory_No=&Publish_Date=${BookPublisherDate}&Category=${BookCategory}&pageNumber=${pageNumber}&pageSize=${props?.size}`)
             .then(res => {
                 dispatch(BooksStore(res?.data?.result))
                 setLoader(true)
@@ -106,7 +107,7 @@ const Books = (props) => {
                                                     <p><IoCalendarOutline />{item?.publish_Date}</p>
                                                 </BookData>
                                                 <BookTitle>
-                                                    <h6>{item?.book_Title}</h6>
+                                                    <h6>{item?.title}</h6>
                                                 </BookTitle>
                                                 <BookLink>
                                                     <p>{t('BAT')} <FaArrowRight /></p>

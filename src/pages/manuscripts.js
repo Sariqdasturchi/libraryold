@@ -18,6 +18,7 @@ import Paper from '@mui/material/Paper';
 // MUI Pagination
 import Pagination from '@mui/material/Pagination';
 import Stack from '@mui/material/Stack';
+import axiosInstance from "../api/axios";
 
 const StyledTableCell = styled(TableCell)(({ theme }) => ({
     [`&.${tableCellClasses.head}`]: {
@@ -47,7 +48,7 @@ const Menuscripts = () => {
     const navigate = useNavigate();
 
     useEffect(() => {
-        axios.get(`https://e-libraryrest.samdu.uz/api/Ancient?pageNumber=${pageNumber}&pageSize=10`)
+        axiosInstance.get(`/api/Ancient?pageNumber=${pageNumber}&pageSize=10`)
             .then(res => {
                 setBooks(res?.data?.result);
             })

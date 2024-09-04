@@ -7,7 +7,7 @@ export default function MainSearch() {
     const navigate = useNavigate();
 
     function handleMainSearch() {
-        navigate(`/order-book/?Book_Title=${mainSearchValue}&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=1&pageNumber=0&pageSize=12`)
+        navigate(`/order-book/?title=${mainSearchValue}&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=1&pageNumber=0&pageSize=12`)
     }
 
   return (

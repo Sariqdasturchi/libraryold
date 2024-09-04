@@ -4,6 +4,7 @@ import Footer from "../components/footer";
 import styled from "styled-components";
 import { useParams } from "react-router-dom";
 import axios from "axios";
+import axiosInstance from "../api/axios";
 
 
 
@@ -12,7 +13,7 @@ const SingleMenuScript = () => {
     const [sinleSlave, setSingleSlave] = useState({});
 
     useEffect(() => {
-        axios.get(`https://e-libraryrest.samdu.uz/api/Ancient/${params.id}`)
+        axiosInstance.get(`/api/Ancient/${params.id}`)
             .then(res => {
                 setSingleSlave(res?.data?.result)
             })

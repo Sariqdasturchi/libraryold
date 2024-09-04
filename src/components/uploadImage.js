@@ -6,6 +6,7 @@ import { MdOutlineAddPhotoAlternate } from 'react-icons/md'
 import { useDispatch } from 'react-redux';
 import styled from 'styled-components';
 import { uploadImageFunc } from '../store/uploadImage';
+import axiosInstance from '../api/axios';
 
 
 export default function UploadImg(props) {
@@ -18,7 +19,7 @@ export default function UploadImg(props) {
         let formData = new FormData();
         formData.append('File', acceptedFiles[0]);
 
-        axios.post(`https://e-libraryrest.samdu.uz/api/Post/UploadPostImage?type=cover`, formData)
+        axiosInstance.post(`/api/Post/UploadPostImage?type=cover`, formData)
             .then(res => {
                 if (props.type === 'main') {
                     dispatch(uploadImageFunc(res?.data?.result?.id));

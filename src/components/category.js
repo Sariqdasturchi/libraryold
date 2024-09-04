@@ -15,19 +15,19 @@ const Category = () => {
     
 
     function handleCategory() {
-        navigate(`/order-book/?Book_Title=&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=${1}&pageNumber=${0}&pageSize=${12}`)
+        navigate(`/order-book/?title=&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=${1}&pageNumber=${0}&pageSize=${12}`)
     }
 
     function handleCategory1() {
-        navigate(`/order-book/?Book_Title=&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=${4}&pageNumber=${0}&pageSize=${12}`)
+        navigate(`/order-book/?title=&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=${4}&pageNumber=${0}&pageSize=${12}`)
     }
 
     function handleCategory2() {
-        navigate(`/order-book/?Book_Title=&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=${3}&pageNumber=${0}&pageSize=${12}`)
+        navigate(`/order-book/?title=&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=${3}&pageNumber=${0}&pageSize=${12}`)
     }
 
     function handleCategory3() {
-        navigate(`/order-book/?Book_Title=&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=${2}&pageNumber=${0}&pageSize=${12}`)
+        navigate(`/order-book/?title=&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=${2}&pageNumber=${0}&pageSize=${12}`)
     }
 
     function handleCategory4() {

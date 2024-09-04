@@ -2,6 +2,7 @@ import axios from "axios";
 import React, { useState } from "react";
 import styled from "styled-components";
 import { useNavigate } from "react-router-dom";
+import axiosInstance from "../api/axios";
 
 
 const BackPageLogin = () => {
@@ -16,7 +17,7 @@ const BackPageLogin = () => {
 
 
     function handleAdminLogin() {
-        axios.post('https://e-libraryrest.samdu.uz/api/User/Login', Login)
+        axiosInstance.post('/api/User/Login', Login)
             .then(res => {
                 localStorage.setItem('role', res?.data?.result?.user?.role);
                 if(res?.data?.result?.user?.role === 3) {

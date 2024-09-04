@@ -12,6 +12,7 @@ import { toast } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 import { useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
+import axiosInstance from '../api/axios';
 
 
 const SingleBook = () => {
@@ -27,7 +28,7 @@ const SingleBook = () => {
     const { t } = useTranslation();
 
     useEffect(() => {
-        axios.get(`api/Book/${params.id}`)
+        axiosInstance.get(`/api/Book/${params.id}`)
             .then(res => {
                 dispatch(BookStore(res.data.result))
                 setLoader(true)
@@ -40,7 +41,7 @@ const SingleBook = () => {
 
 
     useEffect(() => {
-        axios.get(`api/Book/BookAvailabilityService/${params.id}`)
+        axiosInstance.get(`/api/Book/BookAvailabilityService/${params.id}`)
             .then(res => {
                 setBuildings(res?.data?.result);
             })
@@ -65,7 +66,7 @@ const SingleBook = () => {
 
     useEffect(() => {
         if(buildingID) {
-            axios.post(`https://e-libraryrest.samdu.uz/api/Order?BookId=${params.id}&type=1&BuildingId=${buildingID}`)
+            axiosInstance.post(`/api/Order?BookId=${params.id}&type=1&BuildingId=${buildingID}`)
                 .then(res => {
                     toast.success('Muvofiqiyatli kitob buyutma qilindi');
                     setBuildingID('');
@@ -96,7 +97,7 @@ const SingleBook = () => {
                                         </h1>
                                     </SingeBookPageImage>
                                     <SingleBookInformation>
-                                        <h4>{VarBook?.book_Title}</h4>
+                                        <h4>{VarBook?.title}</h4>
                                         {VarBook && VarBook?.bookAuthors?.map((item, key) => {
                                             return <p key={key} style={{ display: 'inline-block', paddingRight: '10px' }}>{item?.author?.name}</p>
                                         })}

@@ -39,7 +39,7 @@ const OrderBook = () => {
 
 
     function handleSort() {
-        navigate(`/order-book/?Book_Title=${bookName}&tag=${bookTagName}&Book_Author=${bookAuthorName}&Publisher=${bookPublisherName}&UDK=${bookUDKName}&ISBN_No=&Book_Inventory_No=${bookISBNNumber}&Publish_Date=${bookPunlisherDate}&Category=${category}&pageNumber=0&pageSize=12`)
+        navigate(`/order-book/?title=${bookName}&tag=${bookTagName}&Book_Author=${bookAuthorName}&Publisher=${bookPublisherName}&UDK=${bookUDKName}&ISBN_No=&Book_Inventory_No=${bookISBNNumber}&Publish_Date=${bookPunlisherDate}&Category=${category}&pageNumber=0&pageSize=12`)
     }
 
 

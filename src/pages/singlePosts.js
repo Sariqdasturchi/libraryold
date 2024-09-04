@@ -4,6 +4,7 @@ import Footer from '../components/footer';
 import styled from "styled-components";
 import { useParams } from "react-router-dom";
 import axios from "axios";
+import axiosInstance from "../api/axios";
 
 
 
@@ -13,7 +14,7 @@ const SinglePosts = () => {
     const [post, setPost] = useState({});
 
     useEffect(() => {
-        axios.get(`https://e-libraryrest.samdu.uz/api/Post/${params?.id}`)
+        axiosInstance.get(`/api/Post/${params?.id}`)
             .then(res => {
                 setPost(res?.data?.result)
             })

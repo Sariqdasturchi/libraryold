@@ -6,6 +6,7 @@ import { FaUserGraduate } from "react-icons/fa";
 import { FaUserTie } from "react-icons/fa6";
 import axios from "axios";
 import { useTranslation } from "react-i18next";
+import axiosInstance from "../api/axios";
 
 
 
@@ -15,7 +16,7 @@ const Information = () => {
 
 
     useEffect(() => {
-        axios.get(`https://e-libraryrest.samdu.uz/api/Book?pageNumber=0&pageSize=10`)
+        axiosInstance.get(`/api/Book?pageNumber=0&pageSize=10`)
             .then(res => {
                 setBookCount(res?.data?.result?.totalCount)
             })

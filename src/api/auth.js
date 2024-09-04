@@ -1,8 +1,8 @@
-import axios from "./axios";
+import axiosInstance from "./axios";
 
 const AuthService = {
     async getUser() {
-        const {data} = await axios.get('/api/User/LoginWithAccessToken',{headers:{
+        const {data} = await axiosInstance.get('/api/user/loginwithaccesstoken',{headers:{
             Authorization:`Bearer ${localStorage.getItem('token')}`
         }})
         return data

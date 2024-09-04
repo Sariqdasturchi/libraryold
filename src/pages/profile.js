@@ -18,6 +18,7 @@ import { MdEditSquare } from "react-icons/md";
 import { MdDelete } from "react-icons/md";
 import { toast } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
+import axiosInstance from "../api/axios";
 
 
 
@@ -44,7 +45,7 @@ const Profile = () => {
         formData.append("UserId", UserInformation?.id);
         formData.append("CoverImageId", postImageId);
 
-        axios.post(`https://e-libraryrest.samdu.uz/api/Post`, formData)
+        axiosInstance.post(`/api/Post`, formData)
                 .then(res => {
                     toast.success("Postni yaratish muofiqiyatli bajarildi");
                     setContent('');
@@ -57,7 +58,7 @@ const Profile = () => {
 
 
     function deletePost(itemId) {
-        axios.delete(`https://e-libraryrest.samdu.uz/api/Post/${itemId}`)
+        axiosInstance.delete(`/api/Post/${itemId}`)
             .then(res => {
                 toast.success("Postni o'chirish muofiqiyatli bajarildi");
                 setPostDelete(!postDelete)
@@ -69,7 +70,7 @@ const Profile = () => {
 
 
     useEffect(() => {
-        axios.get(`https://e-libraryrest.samdu.uz/api/Post?UserId=${localStorage.getItem('user_id')}`)
+        axiosInstance.get(`/api/Post?UserId=${localStorage.getItem('user_id')}`)
             .then(res => {
                 setCreatedPosts(res?.data?.result);
             })

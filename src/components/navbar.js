@@ -276,7 +276,7 @@ export default function Navbar() {
                                     </Link>
                                     <Electron>
                                         <ul>
-                                            <Link to={`/order-book/?Book_Title=&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=${1}&pageNumber=${0}&pageSize=${12}`} style={{color: '#000'}}>
+                                            <Link to={`/order-book/?title=&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=${1}&pageNumber=${0}&pageSize=${12}`} style={{color: '#000'}}>
                                                 <ElectronItem>
                                                     <ElectronImg>
                                                         <h5>
@@ -288,7 +288,7 @@ export default function Navbar() {
                                                     </ElectronTitle>
                                                 </ElectronItem>
                                             </Link>
-                                            <Link to={`/order-book/?Book_Title=&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=${4}&pageNumber=${0}&pageSize=${12}`} style={{color: '#000'}}>
+                                            <Link to={`/order-book/?title=&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=${4}&pageNumber=${0}&pageSize=${12}`} style={{color: '#000'}}>
                                                 <ElectronItem>
                                                     <ElectronImg>
                                                         <h5>
@@ -300,7 +300,7 @@ export default function Navbar() {
                                                     </ElectronTitle>
                                                 </ElectronItem>
                                             </Link>
-                                            <Link to={`/order-book/?Book_Title=&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=${3}&pageNumber=${0}&pageSize=${12}`} style={{color: '#000'}}>
+                                            <Link to={`/order-book/?title=&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=${3}&pageNumber=${0}&pageSize=${12}`} style={{color: '#000'}}>
                                                 <ElectronItem>
                                                     <ElectronImg>
                                                         <h5>
@@ -312,7 +312,7 @@ export default function Navbar() {
                                                     </ElectronTitle>
                                                 </ElectronItem>
                                             </Link>
-                                            <Link to={`/order-book/?Book_Title=&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=${2}&pageNumber=${0}&pageSize=${12}`} style={{color: '#000'}}>
+                                            <Link to={`/order-book/?title=&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=${2}&pageNumber=${0}&pageSize=${12}`} style={{color: '#000'}}>
                                                 <ElectronItem>
                                                     <ElectronImg>
                                                         <h5>
@@ -473,16 +473,16 @@ export default function Navbar() {
                     <button onClick={handleNavItem4}>{t('ELECTRON_BOOKS')}</button>
                     {mobNav4 && 
                         <ul>
-                            <Link to={`/order-book/?Book_Title=&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=1&pageNumber=0&pageSize=12`}>
+                            <Link to={`/order-book/?title=&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=1&pageNumber=0&pageSize=12`}>
                                 <li>{t('BOOKS')}</li>
                             </Link>
-                            <Link to={`/order-book/?Book_Title=&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=4&pageNumber=0&pageSize=12`}>
+                            <Link to={`/order-book/?title=&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=4&pageNumber=0&pageSize=12`}>
                                 <li>{t('ARTICLES')}</li>
                             </Link>
-                            <Link to={`/order-book/?Book_Title=&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=3&pageNumber=0&pageSize=12`}>
+                            <Link to={`/order-book/?title=&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=3&pageNumber=0&pageSize=12`}>
                                 <li>{t('DISSERTATIONS')}</li>
                             </Link>
-                            <Link to={`/order-book/?Book_Title=&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=2&pageNumber=0&pageSize=12`}>
+                            <Link to={`/order-book/?title=&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=2&pageNumber=0&pageSize=12`}>
                                 <li>{t('MONOGRAPHS')}</li>
                             </Link>
                             <Link to={`/menuscripts`}>

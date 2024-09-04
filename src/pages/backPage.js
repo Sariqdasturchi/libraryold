@@ -2,6 +2,7 @@ import axios from "axios";
 import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import styled from "styled-components";
+import axiosInstance from "../api/axios";
 
 
 
@@ -13,7 +14,7 @@ const BackPage = () => {
     const [role, setRole] = useState(localStorage.getItem('role'))
 
     useEffect(() => {
-        axios.get('https://e-libraryrest.samdu.uz/api/Building')
+        axiosInstance.get('/api/Building')
             .then(res => {
                 setBuildings(res?.data?.result)
             })

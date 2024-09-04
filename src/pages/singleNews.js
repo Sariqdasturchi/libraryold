@@ -5,6 +5,7 @@ import styled from "styled-components";
 import { useParams } from "react-router-dom";
 import axios from "axios";
 import Loader from "./loader";
+import axiosInstance from "../api/axios";
 
 
 
@@ -25,7 +26,7 @@ const SingleNews = () => {
     }, [currentLang])
 
     useEffect(() => {
-        axios.get(`https://e-libraryrest.samdu.uz/api/News/${params?.id}`)
+        axiosInstance.get(`/api/News/${params?.id}`)
             .then(res => {
                 setSingleNew(res?.data?.result);
                 setTitleString(res?.data?.result.title)

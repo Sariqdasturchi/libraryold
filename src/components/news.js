@@ -11,6 +11,7 @@ import axios from 'axios';
 import { IoCalendarOutline } from 'react-icons/io5';
 import Loader from '../pages/loader';
 import { useTranslation } from 'react-i18next';
+import axiosInstance from '../api/axios';
 
 
 
@@ -62,7 +63,7 @@ function SimpleSlider() {
 
 
     useEffect(() => {
-        axios.get(`https://e-libraryrest.samdu.uz/api/News?pageNumber=0&pageSize=10`)
+        axiosInstance.get(`/api/News?pageNumber=0&pageSize=10`)
             .then(res => {
                 setNews(res?.data?.result?.items);
                 setLoader(true);
