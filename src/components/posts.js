@@ -73,7 +73,7 @@ function SimpleSlider() {
                                 return (
                                     <Link to={`single-post/${item?.id}`}>
                                         <SliderBox>
-                                            <img src={'https://e-libraryrest.samdu.uz/'+item?.coverImage?.originFileUrl} alt={`Slide`} />
+                                            <img src={`https://e-libraryrest.samdu.uz/api/file/downloadimagefile/${item?.coverImage?.id}/middle`} alt={`Slide`} />
                                             <Link to={`single-post/${item?.id}`}>
                                                 <SliderBoxTop>
                                                     <SliderBoxGrid>

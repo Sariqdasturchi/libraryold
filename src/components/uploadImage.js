@@ -27,7 +27,7 @@ export default function UploadImg(props) {
                 }
                 if (props.type === 'content') {
                     setImageId(res?.data?.result?.fileUrl)
-                    navigator.clipboard.writeText(`https://e-libraryrest.samdu.uz/${res?.data?.result?.fileUrl}`)
+                    navigator.clipboard.writeText(`https://e-libraryrest.samdu.uz/api/file/downloadimagefile/${res?.data?.result?.id}/middle`)
                 }
             })
             .catch(err => {

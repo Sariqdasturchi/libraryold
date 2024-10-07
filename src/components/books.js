@@ -100,7 +100,7 @@ const Books = (props) => {
                                                 {/* <p>
                                                     {like ? <button onClick={() => setLike(false)}><FaRegHeart style={{ color: 'red' }} /></button> : <button onClick={() => setLike(true)}><FaHeart style={{ color: 'red' }} /></button>}
                                                 </p> */}
-                                                <img src={'https://e-libraryrest.samdu.uz/' + item?.coverImage?.fileUrl} alt="book_image" />
+                                                <img src={`https://e-libraryrest.samdu.uz/api/file/downloadimagefile/${item?.coverImage?.id}/middle`} alt="book_image" />
                                             </BookImageBox>
                                             <BookAbout>
                                                 <BookData>
