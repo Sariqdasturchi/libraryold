@@ -16,7 +16,7 @@ const BackPage = () => {
     useEffect(() => {
         axiosInstance.get('/api/Building')
             .then(res => {
-                setBuildings(res?.data?.result)
+                setBuildings(res?.data?.result?.items)
             })
             .catch(err => {
                 console.log(err)
@@ -32,11 +32,11 @@ const BackPage = () => {
         navigate('/')
     }
 
-    localStorage.setItem('bulding', bulding);
+    localStorage.setItem('building', bulding);
 
     return (
         <>
-            {role == 3 
+            {role == 2 
                 ?
                 <BackPageBox>
                     <BackPageContainer>

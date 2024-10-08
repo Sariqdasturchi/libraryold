@@ -25,7 +25,6 @@ const Information = () => {
             })
     })
 
-    console.log(bookCount)
 
 
     return (

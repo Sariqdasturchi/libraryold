@@ -3,7 +3,6 @@ import Navbar from '../components/navbar';
 import Footer from '../components/footer';
 import styled from "styled-components";
 import { useParams } from "react-router-dom";
-import axios from "axios";
 import axiosInstance from "../api/axios";
 
 
@@ -24,7 +23,6 @@ const SinglePosts = () => {
     }, [])
 
 
-    console.log(params?.id)
 
 
     return (

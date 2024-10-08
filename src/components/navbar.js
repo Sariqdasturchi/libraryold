@@ -366,7 +366,7 @@ export default function Navbar() {
                         <SelectLanBox>
                             <LanguageSelector />
                         </SelectLanBox>
-                        {Role == 3 ? 
+                        {Role == 2 ? 
                             <AttendanceNav>
                                 <button onClick={handleAttendane} className='btn btn-success'>{t('ATTENDANCE')}</button>
                             </AttendanceNav>
@@ -374,7 +374,7 @@ export default function Navbar() {
                             null
                         }
                         <NavProfile>
-                            {userInformation?.access_token ?
+                            {userInformation?.accessToken ?
                                 <button onClick={dropdownShow} className='btn'><i class='bx bx-user-circle'></i></button>
                                 :
                                 <button className='btn btn-success' onClick={handleClickProfile}>{t('ENTER')}</button>
@@ -394,7 +394,7 @@ export default function Navbar() {
                             </MobileNav>
                             {showdropdown &&
                                 <NavDropDownProfile>
-                                    {userInformation?.access_token ? 
+                                    {userInformation?.accessToken ? 
                                         <>
                                             <button onClick={() => navigate('/profile')} className='btn btn-success w-100 mb-1'>{t('PROFILE')}</button>
                                             <button onClick={handleExit} className='btn btn-success w-100'>{t('EXIT')}</button>

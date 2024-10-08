@@ -11,7 +11,6 @@ import { FaHeart } from "react-icons/fa";
 
 const OrderBooks = (props) => {
     const [like, setLike] = useState(true);
-    console.log(like)
 
 
     const BookGrid = styled.div`

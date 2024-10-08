@@ -22,7 +22,6 @@ const SingleMenuScript = () => {
             })
     }, [])
 
-    console.log(sinleSlave);
 
 
 

@@ -44,7 +44,6 @@ const SingleNews = () => {
     },[titleString])
 
     useEffect(() => {
-        console.log(singleNew?.content)
         if(singleNew)
             setContent(JSON.parse(singleNew?.content))
     }, [singleNew?.content])

@@ -50,6 +50,7 @@ function App() {
   const getUser = async () => {
     try {
         const rees = await AuthService.getUser();
+        
         dispatch(UserStore(rees?.result))
     } catch (error) {
           console.log(error)

@@ -22,12 +22,14 @@ const Attendance = () => {
     const Role = localStorage.getItem('role');
     const { t } = useTranslation();
     const [loader, setLoader] = useState(false);
+    const [hash, setHash] = useState(null);
 
-
+    //get hash
     useEffect(() => {
         setLoader(true);
-        axiosInstance.get(`/api/Building`)
+        axiosInstance.get(`/api/user/getattedancehash`)
             .then(res => {
+                setHash(res.data);
                 setLoader(false);
             })
             .catch(err => {
@@ -40,7 +42,7 @@ const Attendance = () => {
         let Input = document.getElementById('input_attendance');
         if(inputValue) {
             setLoader(true);
-            axiosInstance.post(`/api/User/Attendance?query=${inputValue}&buildingId=${localStorage.getItem('bulding')}`)
+            axiosInstance.post(`/api/User/Attendance?query=${inputValue}&buildingId=${localStorage.getItem('building')}&hash=${hash}`)
                 .then(res => {
                     toast.success('Davomatingiz qabul qilindi');
                     Input.value = '';
@@ -55,7 +57,7 @@ const Attendance = () => {
 
 
     useEffect(() => {
-        setQRCodeValue(localStorage.getItem('bulding'))
+        setQRCodeValue(localStorage.getItem('building'))
     }, [])
 
 
@@ -66,7 +68,7 @@ const Attendance = () => {
             <AttendanceBox>
                 {loader ? <Loader /> : null}
                 <div className="container">
-                    {Role == 3 ?
+                    {Role == 2 ?
                         <>
                             <Header>
                                 <h1>{t('ATTENDANCE_HEADER')}</h1>

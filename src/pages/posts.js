@@ -22,7 +22,7 @@ const News = () => {
     useEffect(() => {
         axiosInstance.get(`/api/Post`)
             .then(res => {
-                setPosts(res?.data?.result)
+                setPosts(res?.data?.result?.items)
                 setLoader(true);
             })
             .catch(err => {
@@ -51,7 +51,7 @@ const News = () => {
                                     <Link to={`/single-post/${item?.id}`} style={{color: '#000'}}>
                                         <NewsItem>
                                             <NewsItemImage>
-                                                <img src={'https://e-libraryrest.samdu.uz/' + item?.coverImage?.originFileUrl} alt="news_image" />
+                                                <img src={`https://e-libraryrest.samdu.uz/api/file/downloadimagefile/${item?.coverImage?.id}/middle`} alt="news_image" />
                                             </NewsItemImage>
                                             <NewsInformationBox>
                                                 <p><IoCalendarOutline /> {new Date(item?.createdAt).toLocaleDateString()}</p>
@@ -88,6 +88,7 @@ const News = () => {
 
 const NewsBox = styled.div`
     margin-top: 85px;
+    margin-bottom:200px;
 `
 
 const NewsItems = styled.div`

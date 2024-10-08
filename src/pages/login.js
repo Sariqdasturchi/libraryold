@@ -54,7 +54,7 @@ const Login = () => {
         axiosInstance.post('/api/user/loginwithemail', LOGIN)
             .then(res => {
                 dispatch(UserStore(res.data.result));
-                localStorage.setItem('token', res.data.result.access_token);
+                localStorage.setItem('token', res.data.result.accessToken);
                 toast.success('Tizimga muvafaqatli kirdingiz');
                 navigate('/profile');
                 setLoader(false);
@@ -77,7 +77,7 @@ const Login = () => {
         axiosInstance.post('/api/user/loginwithhemis', LOGIN)
             .then(res => {
                 dispatch(UserStore(res.data.result));
-                localStorage.setItem('token', res.data.result.access_token)
+                localStorage.setItem('token', res.data.result.accessToken)
                 navigate('/profile');
                 setLoader(false);
                 toast.success('Tizimga muvafaqatli kirdingiz');

@@ -81,7 +81,6 @@ const Profile = () => {
   }, [UserInformation?.id, postDelete]);
 
   const onDrop = (acceptedFiles) => {
-    console.log("Accepted Files:", acceptedFiles);
   };
 
   const { getRootProps, getInputProps } = useDropzone({ onDrop });
@@ -163,7 +162,7 @@ const Profile = () => {
             >
               {t("USER_INFORMATION")}
             </button>
-            {UserInformation?.role === 5 ? (
+            {UserInformation?.role <5? (
               <>
                 <button
                   style={{

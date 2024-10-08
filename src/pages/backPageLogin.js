@@ -17,11 +17,12 @@ const BackPageLogin = () => {
 
 
     function handleAdminLogin() {
-        axiosInstance.post('/api/User/Login', Login)
+        axiosInstance.post('/api/user/loginwithemail', Login)
             .then(res => {
+                console.log(res?.data?.isSuccess);
+                
                 localStorage.setItem('role', res?.data?.result?.user?.role);
-                if(res?.data?.result?.user?.role === 3) {
-                    console.log("SALOM")
+                if(res?.data?.isSuccess) {
                     navigate('/admin');
                 } else {
                     navigate('/admin-login')

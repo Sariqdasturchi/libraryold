@@ -74,7 +74,6 @@ function SimpleSlider() {
             })
     }, [])
 
-    console.log(news);
 
     return (
         <News className='news mt-3 mb-3'>

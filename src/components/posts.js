@@ -52,7 +52,7 @@ function SimpleSlider() {
     useEffect(() => {
         axiosInstance.get(`/api/Post`)
             .then(res => {
-                setPosts(res?.data?.result);
+                setPosts(res?.data?.result?.items);
                 setLoader(true);
             })
             .catch(err => {
@@ -61,7 +61,6 @@ function SimpleSlider() {
             })
     }, [])
 
-    console.log(posts);
 
     return (
         <News className='news mt-3 mb-3'>
@@ -69,7 +68,7 @@ function SimpleSlider() {
                 <Header title={t('POSTS')} />
                 {loader ? 
                     <MySlider {...settings}>
-                        {posts?.items && posts?.items?.map((item) => {
+                        {posts && posts?.map((item) => {
                                 return (
                                     <Link to={`single-post/${item?.id}`}>
                                         <SliderBox>

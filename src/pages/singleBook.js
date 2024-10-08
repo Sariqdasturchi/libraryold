@@ -13,6 +13,7 @@ import 'react-toastify/dist/ReactToastify.css';
 import { useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import axiosInstance from '../api/axios';
+import fileDownload from 'js-file-download';
 
 
 const SingleBook = () => {
@@ -55,7 +56,12 @@ const SingleBook = () => {
     }
 
     function handleReadBook() {
-        window.open(`https://e-libraryrest.samdu.uz/${VarBook?.book_File?.fileUrl}`)
+        axiosInstance.get(`https://e-libraryrest.samdu.uz/api/file/getbookpart/${VarBook?.id}`)
+            .then(res=>{
+                fileDownload(res.data,VarBook.title);
+
+            })
+        // window.open(`https://e-libraryrest.samdu.uz/api/file/getbookpart/${VarBook?.id}`)
     }
 
 
@@ -93,7 +99,7 @@ const SingleBook = () => {
                                 <SingleBookBoxPageGrid>
                                     <SingeBookPageImage>
                                         <h1>
-                                            <img src={'https://e-libraryrest.samdu.uz/' + VarBook?.coverImage?.fileUrl} alt='single_book_image' />
+                                            <img src={`https://e-libraryrest.samdu.uz/api/file/downloadimagefile/${VarBook?.coverImage?.id}/middle`} alt='single_book_image' />
                                         </h1>
                                     </SingeBookPageImage>
                                     <SingleBookInformation>
@@ -102,18 +108,18 @@ const SingleBook = () => {
                                             return <p key={key} style={{ display: 'inline-block', paddingRight: '10px' }}>{item?.author?.name}</p>
                                         })}
                                         <SinglePageButtons>
-                                            <button onClick={handleOpenBook} disabled={User?.access_token ? false : true}>
+                                            {/* <button onClick={handleOpenBook} disabled={User?.accessToken ? false : true}> */}
                                                 {/* <a disabled={User?.access_token ? false : true} style={{color: '#000'}} href={`https://e-libraryrest.samdu.uz/${VarBook?.book_File?.fileUrl}`}>Online o'qish</a> */}
-                                                {t('ONLINE_READ')}
-                                            </button>
-                                            <button onClick={handleOrder} disabled={User?.access_token ? false : true}>{t('ORDER_BOOK')}</button>
-                                            <button onClick={handleReadBook} disabled={User?.access_token ? false : true}>
+                                                {/* {t('ONLINE_READ')} */}
+                                            {/* </button> */}
+                                            {/* <button onClick={handleOrder} disabled={User?.accessToken ? false : true}>{t('ORDER_BOOK')}</button> */}
+                                            <button onClick={handleReadBook} disabled={User?.accessToken ? false : true}>
                                                 {/* <a style={{color: '#000'}} href={`https://e-libraryrest.samdu.uz/${VarBook?.book_File?.fileUrl}`} target='_blank' rel="noreferrer">Yuklab olish</a> */}
                                                 {t('DOWNLOAD')}
                                             </button>
                                             <button disabled>{t('ADD_FOWARATE')}</button>
                                         </SinglePageButtons>
-                                        {User?.access_token ? '' : 
+                                        {User?.accessToken ? '' : 
                                                 <DangerBox>
                                                     <div>
                                                         <CgDanger />
@@ -127,7 +133,7 @@ const SingleBook = () => {
                                             <tbody>
                                                 <tr>
                                                     <th scope="row">{t('ISBN')}</th>
-                                                    <td>{VarBook?.isbN_No ? VarBook?.isbN_No : "Aniqlanmadi"}</td>
+                                                    <td>{VarBook?.isbn ? VarBook?.isbn : "Aniqlanmadi"}</td>
                                                 </tr>
                                                 <tr>
                                                     <th scope="row">{t('UDK')}</th>
@@ -162,7 +168,7 @@ const SingleBook = () => {
                                             </tbody>
                                         </table>
                                         <b>{t('ABSTRACT')}: </b>
-                                        <p>{VarBook?.book_Description}</p>
+                                        <p>{VarBook?.description}</p>
                                     </SingleBookInformation>
                                 </SingleBookBoxPageGrid>
                             </SingleBookPageBox>
