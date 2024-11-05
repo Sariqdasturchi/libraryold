@@ -57,9 +57,13 @@ const SingleBook = () => {
 
     function handleReadBook() {
         toast.info('Yuklanmoqda!');
-        axiosInstance.get(`${process.env.REACT_APP_BACKEND_URL}api/file/getbookpart/${VarBook?.id}`)
+        axiosInstance.get(`${process.env.REACT_APP_BACKEND_URL}api/file/getbookpart/${VarBook?.id}`, {
+            responseType: 'blob'
+        })
             .then(res=>{
-                fileDownload(res.data,VarBook.title);
+                console.log(res);
+                
+                fileDownload(res.data,VarBook.title+VarBook.book_File.extension);
                 toast.success('Yuklandi!');
             }).catch(err=>{
                 toast.error('Xatolik!');
