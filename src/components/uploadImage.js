@@ -27,7 +27,7 @@ export default function UploadImg(props) {
                 }
                 if (props.type === 'content') {
                     setImageId(res?.data?.result?.fileUrl)
-                    navigator.clipboard.writeText(`https://e-libraryrest.samdu.uz/api/file/downloadimagefile/${res?.data?.result?.id}/middle`)
+                    navigator.clipboard.writeText(`${process.env.REACT_APP_BACKEND_URL}api/file/downloadimagefile/${res?.data?.result?.id}/middle`)
                 }
             })
             .catch(err => {
@@ -45,7 +45,7 @@ export default function UploadImg(props) {
                 <MdOutlineAddPhotoAlternate {...getInputProps()} />
             </FrontImageBox>
             <FrontImageText>
-                <p>{imageId ? `https://e-libraryrest.samdu.uz/${imageId}` : 'Rasmni yulash uchun surub olib keling yoki bosing'}</p>
+                <p>{imageId ? `${process.env.REACT_APP_BACKEND_URL}${imageId}` : 'Rasmni yulash uchun surub olib keling yoki bosing'}</p>
             </FrontImageText>
         </FrontImage>
     )

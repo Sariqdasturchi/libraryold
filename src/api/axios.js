@@ -13,7 +13,7 @@ import axios from "axios";
 
 
 const axiosInstance = axios.create({
-	baseURL: 'https://e-libraryrest.samdu.uz/'
+  baseURL:process.env.REACT_APP_BACKEND_URL
 });
 
 axiosInstance.interceptors.request.use(config => {
@@ -21,6 +21,7 @@ axiosInstance.interceptors.request.use(config => {
   if(token){
     config.headers.Authorization = `Bearer ${token}`
   }
+  
 	return config;
 });
 

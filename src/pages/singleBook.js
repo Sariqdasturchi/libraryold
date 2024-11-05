@@ -52,16 +52,19 @@ const SingleBook = () => {
     }, [])
 
     function handleOpenBook() {
-        window.open(`https://e-libraryrest.samdu.uz/${VarBook?.book_File?.fileUrl}`)
+        window.open(`${process.env.REACT_APP_BACKEND_URL}${VarBook?.book_File?.fileUrl}`)
     }
 
     function handleReadBook() {
-        axiosInstance.get(`https://e-libraryrest.samdu.uz/api/file/getbookpart/${VarBook?.id}`)
+        toast.info('Yuklanmoqda!');
+        axiosInstance.get(`${process.env.REACT_APP_BACKEND_URL}api/file/getbookpart/${VarBook?.id}`)
             .then(res=>{
                 fileDownload(res.data,VarBook.title);
-
+                toast.success('Yuklandi!');
+            }).catch(err=>{
+                toast.error('Xatolik!');
             })
-        // window.open(`https://e-libraryrest.samdu.uz/api/file/getbookpart/${VarBook?.id}`)
+        // window.open(`${process.env.REACT_APP_BACKEND_URL}api/file/getbookpart/${VarBook?.id}`)
     }
 
 
@@ -99,7 +102,7 @@ const SingleBook = () => {
                                 <SingleBookBoxPageGrid>
                                     <SingeBookPageImage>
                                         <h1>
-                                            <img src={`https://e-libraryrest.samdu.uz/api/file/downloadimagefile/${VarBook?.coverImage?.id}/middle`} alt='single_book_image' />
+                                            <img src={`${process.env.REACT_APP_BACKEND_URL}api/file/downloadimagefile/${VarBook?.coverImage?.id}/middle`} alt='single_book_image' />
                                         </h1>
                                     </SingeBookPageImage>
                                     <SingleBookInformation>
@@ -109,12 +112,12 @@ const SingleBook = () => {
                                         })}
                                         <SinglePageButtons>
                                             {/* <button onClick={handleOpenBook} disabled={User?.accessToken ? false : true}> */}
-                                                {/* <a disabled={User?.access_token ? false : true} style={{color: '#000'}} href={`https://e-libraryrest.samdu.uz/${VarBook?.book_File?.fileUrl}`}>Online o'qish</a> */}
+                                                {/* <a disabled={User?.access_token ? false : true} style={{color: '#000'}} href={`${process.env.REACT_APP_BACKEND_URL}${VarBook?.book_File?.fileUrl}`}>Online o'qish</a> */}
                                                 {/* {t('ONLINE_READ')} */}
                                             {/* </button> */}
                                             {/* <button onClick={handleOrder} disabled={User?.accessToken ? false : true}>{t('ORDER_BOOK')}</button> */}
                                             <button onClick={handleReadBook} disabled={User?.accessToken ? false : true}>
-                                                {/* <a style={{color: '#000'}} href={`https://e-libraryrest.samdu.uz/${VarBook?.book_File?.fileUrl}`} target='_blank' rel="noreferrer">Yuklab olish</a> */}
+                                                {/* <a style={{color: '#000'}} href={`${process.env.REACT_APP_BACKEND_URL}${VarBook?.book_File?.fileUrl}`} target='_blank' rel="noreferrer">Yuklab olish</a> */}
                                                 {t('DOWNLOAD')}
                                             </button>
                                             <button disabled>{t('ADD_FOWARATE')}</button>

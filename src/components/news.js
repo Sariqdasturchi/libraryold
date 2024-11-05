@@ -85,7 +85,7 @@ function SimpleSlider() {
                                 return (
                                     <Link to={`single-news/${item?.id}`}>
                                         <SliderBox>
-                                            <img src={`https://e-libraryrest.samdu.uz/api/file/downloadimagefile/${item?.coverImage?.id}/middle`} alt={`Slide`} />
+                                            <img src={`${process.env.REACT_APP_BACKEND_URL}api/file/downloadimagefile/${item?.coverImage?.id}/middle`} alt={`Slide`} />
                                             <Link to={`single-news/${item?.id}`}>
                                                 <SliderBoxTop>
                                                     <SliderBoxGrid>

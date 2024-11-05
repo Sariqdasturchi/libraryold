@@ -57,8 +57,8 @@ const Attendance = () => {
 
 
     useEffect(() => {
-        setQRCodeValue(localStorage.getItem('building'))
-    }, [])
+        setQRCodeValue(localStorage.getItem('building')+";"+hash)
+    }, [hash])
 
 
 

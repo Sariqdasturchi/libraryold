@@ -69,7 +69,7 @@ const News = () => {
                                     <Link to={`/single-news/${item?.id}`} style={{color: '#000'}}>
                                         <NewsItem>
                                             <NewsItemImage>
-                                                <img src={`https://e-libraryrest.samdu.uz/api/file/downloadimagefile/${item?.coverImage?.id}/middle`} alt="news_image" />
+                                                <img src={`${process.env.REACT_APP_BACKEND_URL}api/file/downloadimagefile/${item?.coverImage?.id}/middle`} alt="news_image" />
                                             </NewsItemImage>
                                             <NewsInformationBox>
                                                 <p><IoCalendarOutline /> {new Date(item?.createdAt).toLocaleDateString()}</p>

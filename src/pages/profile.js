@@ -293,7 +293,7 @@ const Profile = () => {
                           >
                             <PostImageBox>
                               <img
-                                src={`https://e-libraryrest.samdu.uz/api/file/downloadimagefile/${item?.coverImage?.id}/middle`}
+                                src={`${process.env.REACT_APP_BACKEND_URL}api/file/downloadimagefile/${item?.coverImage?.id}/middle`}
                                 alt="post_image"
                               />
                             </PostImageBox>
