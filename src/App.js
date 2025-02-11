@@ -40,6 +40,9 @@ import Branch1 from "./pages/branch1";
 import Menuscripts from "./pages/manuscripts";
 import SingleMenuScript from "./pages/single-menuscript";
 import Partners from "./pages/partners";
+import axios from "axios";
+import Journals from "./pages/journals";
+import SingleJournal from "./pages/single-journal";
 
 
 function App() {
@@ -58,6 +61,16 @@ function App() {
   }
 
   useEffect(() => {
+    axios.post("https://iqtidor.samduufu.uz/api/v1/auth/login/",{
+      username:"455221100101",
+      password:"asliddin4841"
+    }).then(res=>{
+      console.log(res);
+      
+    }).catch(err=>{
+      console.log(err);
+      
+    })
       getUser()
   }, [])
 
@@ -99,7 +112,9 @@ function App() {
               <Route path="/branch-4" element={<Branch1 />} />
               <Route path="/menuscripts" element={<Menuscripts />} />
               <Route path="/internationalbase" element={<Partners />} />
+              <Route path="/journals" element={<Journals />} />
               <Route path="/single-menuscript/:id" element={<SingleMenuScript />} />
+              <Route path="/single-journal/:id" element={<SingleJournal />} />
               <Route path="*" element={<ErrorPage />} />
             </Routes>
           </BrowserRouter>

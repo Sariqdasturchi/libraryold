@@ -3,7 +3,7 @@ import styled from 'styled-components'
 import logo from '../images/icon-512.png';
 import { Link } from 'react-router-dom';
 import { BsFillInfoSquareFill } from "react-icons/bs";
-import { FaHistory, FaNetworkWired } from "react-icons/fa";
+import { FaHistory, FaJournalWhills, FaNetworkWired } from "react-icons/fa";
 import { FaUserGraduate } from "react-icons/fa";
 import BulidingImage from '../images/navbar/section/buliding.avif';
 import { FaBookOpen } from "react-icons/fa6";
@@ -345,6 +345,18 @@ export default function Navbar() {
                                                     </ElectronImg>
                                                     <ElectronTitle>
                                                         <p>{t('PARTNERS')}</p>
+                                                    </ElectronTitle>
+                                                </ElectronItem>
+                                            </Link>
+                                            <Link to={'/journals'} style={{color: '#000'}}>
+                                                <ElectronItem>
+                                                    <ElectronImg>
+                                                        <h5>
+                                                            <FaJournalWhills  />
+                                                        </h5>
+                                                    </ElectronImg>
+                                                    <ElectronTitle>
+                                                        <p>{t('Journals')}</p>
                                                     </ElectronTitle>
                                                 </ElectronItem>
                                             </Link>

@@ -219,6 +219,16 @@ const GlobalStyle = createGlobalStyle`
       color: #0275d8;
       text-transform: uppercase;
     }
+    .listItem{
+      list-style: none;
+
+    }
+      .journal-article {
+        margin-top: 10px;
+        a {
+          color: #0275d8;
+        }
+      }
   }
 }
 
