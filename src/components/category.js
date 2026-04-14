@@ -24,7 +24,7 @@ const Category = () => {
 
     function handleCategory2() {
         navigate(`/order-book/?title=&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=${3}&pageNumber=${0}&pageSize=${12}`)
-    }
+    } 
 
     function handleCategory3() {
         navigate(`/order-book/?title=&tag=&Book_Author=&Publisher=&UDK=&ISBN_No=&Book_Inventory_No=&Publish_Date=&Category=${2}&pageNumber=${0}&pageSize=${12}`)
@@ -87,7 +87,7 @@ const Category = () => {
                         <CategoryItem data-aos="zoom-in" data-aos-delay="400" onClick={handleCategory4} >
                             <CategoryItemBox>
                                 <CategoryImageBox>
-                                    <GiSpellBook />
+                                    <AiFillBook />
                                 </CategoryImageBox>
                                 <CategoryHeaderBox>
                                     <h5>{t('MANUSCRIPTS')}</h5>

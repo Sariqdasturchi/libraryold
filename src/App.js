@@ -43,6 +43,7 @@ import Partners from "./pages/partners";
 import axios from "axios";
 import Journals from "./pages/journals";
 import SingleJournal from "./pages/single-journal";
+import CommunityService from "./pages/CommunityService";
 
 
 function App() {
@@ -115,6 +116,7 @@ function App() {
               <Route path="/journals" element={<Journals />} />
               <Route path="/single-menuscript/:id" element={<SingleMenuScript />} />
               <Route path="/single-journal/:id" element={<SingleJournal />} />
+              <Route path="/community-services" element={<CommunityService />} />
               <Route path="*" element={<ErrorPage />} />
             </Routes>
           </BrowserRouter>

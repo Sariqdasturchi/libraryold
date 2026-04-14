@@ -1,11 +1,10 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import styled from 'styled-components'
 import logo from '../images/icon-512.png';
 import { Link } from 'react-router-dom';
 import { BsFillInfoSquareFill } from "react-icons/bs";
-import { FaHistory, FaJournalWhills, FaNetworkWired } from "react-icons/fa";
+import { FaHandHoldingHeart, FaHistory, FaJournalWhills, FaNetworkWired } from "react-icons/fa";
 import { FaUserGraduate } from "react-icons/fa";
-import BulidingImage from '../images/navbar/section/buliding.avif';
 import { FaBookOpen } from "react-icons/fa6";
 import { GiBookshelf } from "react-icons/gi";
 import { SiGitbook } from "react-icons/si";
@@ -23,7 +22,6 @@ import Image2 from '../images/navbar/branchs/kataloglashtirish.webp';
 import Image3 from '../images/navbar/branchs/service.webp';
 import Image4 from '../images/navbar/branchs/electron.webp';
 import Image5 from '../images/navbar/branchs/forign.webp';
-import BranchImage1 from '../images/navbar/branchs/branch-1.jpg'
 
 
 import { toast } from 'react-toastify';
@@ -357,6 +355,19 @@ export default function Navbar() {
                                                     </ElectronImg>
                                                     <ElectronTitle>
                                                         <p>{t('Journals')}</p>
+                                                    </ElectronTitle>
+                                                </ElectronItem>
+                                            </Link>
+                                            {/* Jamoatchilik uchun kutubxona xizmatlari */}
+                                            <Link to={'/community-services'} style={{color: '#000'}}>
+                                                <ElectronItem>
+                                                    <ElectronImg>
+                                                        <h5>
+                                                            <FaHandHoldingHeart  />
+                                                        </h5>
+                                                    </ElectronImg>
+                                                    <ElectronTitle>
+                                                        <p>{t('community.hero_title')}</p>
                                                     </ElectronTitle>
                                                 </ElectronItem>
                                             </Link>

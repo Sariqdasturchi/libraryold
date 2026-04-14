@@ -30,8 +30,6 @@
     "USER_INFORMATION": "Foydalanuvchi haqida",
     "ORDER_BOOKS_HEADER": "Buyurtma qilingan kitoblar",
     "UPLOAD_IMAGE": "Rasmni yulash uchun surub olib keling yoki bosing",
-
-
     "ADD_FOWARATE": "Sevimlilarga qushish",
     "DOWNLOAD": "Yuklab olish",
     "ONLINE_READ": "Online o'qish",
@@ -41,29 +39,19 @@
     "ORDER_BOOK_COUNT": "Hozzirda kutubxonada mavjud kitonlar soni:",
     "SAVE": "Saqlash",
     "CANCEL": "Bekor qilish",
-
-
     "INFORMATION1": "Axborot-resurs bosh markazi fondi",
     "INFORMATION2": "Elektron kitoblar soni",
     "INFORMATION3": "Kitobxonlar soni",
     "INFORMATION4": "Foydalanuvchilar soni",
-
-
     "UNIVER_NAME": "Sharof Rashidov nomidagi Samarqand davlat universiteti",
     "UNIVER_NAME_WEB": "Arborot Resurs Bosh Markazi veb sayti",
     "UNIVER_NAME_CATEGORY_HEADER": "Bu saytdan topish mumkin bo'lgan kitoblar",
-
-
-
     "LINKS": "Foydali linklar",
     "ADDRESS": "Manzil",
     "NETWORKS": "Biz ijtimoiy tarmoqlarda",
     "BOOK": "kitoblar",
     "MAP": "Xaritani ko'rish",
-
     "ORDER_BOOK_SEARCH_HEADER": "Kitoblarni nomi bo'yicha izlash",
-
-
     "ISBN": "ISBN",
     "UDK": "UDK",
     "LANGUAGE_BOOK": "Tili",
@@ -73,13 +61,8 @@
     "TAGS": "Teglar",
     "PUBLISHER_DATA": "Chop etilgan yili",
     "ABSTRACT": "Annotatsiya",
-
-
     "FILTER": "Kitob malumotlari orqali saralash",
     "SORT": "Saralash",
-
-
-
     "HOME": "Bosh sahifa",
     "CENTER": "Markaz",
     "SECTIONS": "Bo'limlar",
@@ -102,14 +85,11 @@
     "POSTS": "Postlar",
     "NEWS": "Yangiliklar",
     "Journals": "Jurnallar",
-
     "ATTENDANCE_HEADER": "Sharof Rashidov nomidagi Samarqand davlat universiteti axborot-resurs bosh markazi",
     "QRCODE": "Davomatdan o'tish uchun mobil ilova orqali QR Code ni skanerlang",
     "ATTENDANCE_INPUT": "Hemis ID yoki Email pochtangizni kiriting...",
     "CONFIRM": "Tasdiqlash",
     "DOWNLOAD_APP": "Mobil ilovani yuklab olish",
-
-
     "CENTER_ABOUT": "Markaz Haqida",
     "CENTER_ABOUT1": "Samarqand davlat universitetining fundamental kutubxonasi 1927-yilda tashkil topgan. 2006-yilda O’zbekiston Respublikasi Prezidentinig 20-iyundagi “Respublika aholisini axborot kutubxona bilan ta’minlashni tashkil etish to’g’risidagi PQ-381 soni qarori asosida Samarqand davlat universitetining Ilmiy axborot – resurs markazi (ARBM) tashkil etildi. Bunda markaz tizimi va uning faoliyati tubdan o’zgardi.",
     "CENTER_ABOUT2": "Hozirgi kunda ARBM da 5 ta bo’limlar mavjud:",
@@ -121,8 +101,6 @@
     "CENTER_ABOUT8": "Samarqand davlat universiteti Axborot-resurs bosh markazining umumiy fondi -2709527 nusxani tashkil etadi. Shundan, darsliklar- 436202 nusxa, o’quv qo’llanmalar - 628171 nusxa, ilmiy adabiyotlar - 958791 nusxa, badiiy adabiyotlar- 173132 nusxa, boshqa adabiyotlar - 293696 nusxa va xorijiy adabiyotlar 221253 nusxani tashkil etadi.",
     "CENTER_ABOUT9": "ARBM va uning filiallarida 19616 nafar foydalanuchi mavjud. Shundan, 18442 nafari talabalar, 1174 nafari professor-o’qituvchi va boshqa foydalanuvchilarni tashkil etadi.",
     "CENTER_ABOUT10": "ARBM va uning filiallarida hammasi bo’lib 7 o’quv zallari mavjud va unda 430 ta ish o’rinlari tashkil qilingan. ARBMning markaziy o’quv zali va talabalar turar joyi qoshida mavjud bo’lgan 3 o’quv zallar 2-smenada, ya’ni soat 8:00 dan 20:00 gacha faoliyat olib boradi.",
-
-
     "CENTER_HISTORY": "Markaz Tarixi",
     "CENTER_HISTORY1": "Universitet - ilmiy tafakkur maskani, oʼquv-tarbiya uchogʼi, xalqimizning iqtidorli farzandlariga chuqur bilim, maʼrifat beradigan, yoshlarimizning dunyoqarashini shakllantiradigan, insoniy komillik yoʼliga boshlab qoʼyadigan dargoh  - bu  universitet kutubxonasi hisoblanadi.",
     "CENTER_HISTORY2": "Xuddi shu dargohda oʼzining maʼrifiy eshiklarini oʼquvchilarga 1927 yilda ochgan Universitet fundamental kutubxonasi dastlabki qadamlarini hozirgi biologiya fakulteti binosida boshlagan edi. Kutubxonada atigi 3 kishi ishlar, kitoblar jamgʼarmasi ham sanoqli, asosan, Moskva, Qozon, Saratov, Boku universitetlaridan yuborilgan edi. Kitob jamgʼarmasi borgan sari koʼpaydi. Oʼquvchilar soni ham ortib bordi.",
@@ -140,8 +118,6 @@
     "CENTER_HISTORY14": "•  Elektron axborot-resurslar bo’limi;",
     "CENTER_HISTORY15": "•  Xorijiy axborot-kutubxona resurslari bilan ishlash bo’limi;",
     "CENTER_HISTORY16": "IARBM da  universitet talabalariga tezkor va  sifatli xizmat ko‘rsatish uchun barcha shart-sharoitlar yaratilgan. Jumladan, markazda  barcha qulayliklar va jihozlarga ega bo‘lgan  o‘quv zallari, elektron darsliklar va ilmiy va ommabop kitoblardan foydalanish uchun uzluksiz internet bilan ta’minlangan kompyuter xonalari, audio va lingafon xonalari, turli xildagi ijodiiy uchrashuvlar, tadbirlarni o‘tkazish uchun faollar zali, hamda ijodkor talabalar uchun turli yo‘nalishdagi to‘garaklar ham mavjud. Bundan tashqari,  talabalar kunning istalgan vaqtida tashrif buyurib badiiy asarlar, darsliklar hamda turli xildagi  o‘quv qo‘llanmalarni mutolaa qilishi, ijaraga olishi va foydalanishi mumkin. Ziyo maskaniga tashrif buyurgan talaba yoshlar nafaqat kitob mutolaa qilishlari, shu bilan birga, kompyuter va uzluksiz internet xizmatlaridan ham foydalanishlari mumkin. O‘quv zallari 2-smenada, ya’ni soat 8:00  dan 20:00 gacha faoliyat olib boradi.",
-
-
     "ARM": "Axborot resurs markazidan foydalanish qoidalari",
     "ARM1": "Foydalanuvchilar ARM fondidan istalgan hujjatlarni vaqtincha foydalanish uchun olish, shuningdek, mintaqaning AKMdan va boshqa kutubxonalardan hujjatlarning bosma yoki elektron nusxalarini hujjatlarni elektron vositasida yetkazib berish tizimi orqali buyurtma qilish va olish;",
     "ARM2": "Foydalanuvchilar ARMga a’zo bo‘lish uchun tug‘ilganlik to‘g‘risidagi guvohnomani, pasportini yoki uning o‘rnini bosadigan hujjatni, zarur miqdordagi fotosuratlarini taqdim etadilar hamda kitobxon biletini va ro‘yxatdan o‘tkazish varaqasini rasmiylashtirish uchun ma’lumotlar beradilar.",
@@ -152,8 +128,6 @@
     "ARM7": "ARM fondiga zarar yetkazgan shaxslar qonun hujjatlariga muvofiq moddiy, jinoiy yoki boshqacha tarzda javob beradilar.",
     "ARM8": "ARM fondidan olingan hujjat va materiallarni yo‘qotgan yoxud ularga tiklab bo‘ladigan darajada ziyon yetkazgan foydalanuvchilar ularni tegishli ravishda xuddi shunday tomonidan teng qimmatli deb e’tirof etilgan (shu jumladan nusxalari bilan) hujjatlar va materiallar bilan almashtirishi, almashtirish mumkin bo‘lmagan taqdirda ularning qiymatini bir necha baravar miqdorda to‘lashi shart. Qiymatining necha baravar miqdorda to‘lanishi ARM mutaxassislari yoki jalb etilgan mutaxassislar tomonidan, yo‘qotilgan yoki yaroqsizlantirilgan hujjatning qiymatidan kelib chiqqan holda hamda amaldagi tartibga soluvchi hujjatlarga muvofiq belgilanadi.",
     "ARM9": "ARMdan foydalanish qoidalarini buzgani uchun foydalanuvchilar ARMdan foydalanish huquqidan ARM ma’muriyati tomonidan belgilangan muddatga mahrum qilinishi mumkin.",
-
-
     "PUBLISHING_DEPARTMENT": "Ilmiy–uslubiy va axborot-ma’lumot (davriy nashrlar) bo‘limi",
     "PUBLISHING_DEPARTMENT1": "Bo‘limdagi barcha xodimlar ishiga rahbarlik qiladi, xizmatlariga doir ma’lumotlarni kitobxonlarga yetkazadi.",
     "PUBLISHING_DEPARTMENT2": "Bo‘lim jamg‘armasi va ko‘rsatiladigan axborot xizmat turlarini targ‘ibot qiladi.",
@@ -172,7 +146,6 @@
     "PUBLISHING_DEPARTMENT15": "Xizmat ko‘rsatish metodlarini takomillashtirish, qulayliklarni, kutubxonachilik xizmatlari va mahsulotlarini hamma uchun ochiqligini ta’minlaydi.",
     "PUBLISHING_DEPARTMENT16": "Bo‘lim xodimlarini ishlab chiqarish va mehnat intizomlariga, mehnatni muhofaza qilish, texnika xavfsizligi va yong‘indan himoyalanish qonun qoidalariga rioya etishlarini nazorat qilib boradi.",
     "PUBLISHING_DEPARTMENT17": "Milliy kutubxona huzuridagi o‘quv-maslaxat kurslarida va mintaqaviy axborot-kutubxona markazlarida axborot-kutubxona muassasalari kadrlarini qayta tayyorlash va ularning malakasini oshirish bo‘yicha takliflar ishlab chiqish hamda chora-tadbirlarni muvofiqlashtirish.",
-
     "GANTHERING_RESOURCES": "Axborot–kutubxona resurslarini butlash, kataloglashtirish va tizimlashtirish bo‘limi",
     "GANTHERING_RESOURCES1": "Bo‘lim xizmatlariga doir ma’lumotlarni kitobxonlarga yetkazadi;",
     "GANTHERING_RESOURCES2": "Bo‘lim jamg‘armasi va ko‘rsatiladigan axborot xizmat turlarini targ‘ibot qiladi;",
@@ -190,8 +163,6 @@
     "GANTHERING_RESOURCES14": "Fondni kitobxonlar surovi asosida ta’minlanganligini taxdil kiladi;",
     "GANTHERING_RESOURCES15": "Fondga hujjatlarni kelib tushganini, fonddan chiqib ketganini, kutubxonaning, uning bo‘linmalarining jami fondi miqdorini, fondning qanday saqlanganligini, statistik hisoblashni aks ettiruvchi kutubxonachilik fondi hisobini ta’minlaydi;",
     "GANTHERING_RESOURCES16": "Bo‘lim xodimlarini ishlab chiqarish va mehnat intizomlariga, mehnatni muhofaza qilish, texnika xavfsizligi va yong‘indan himoyalanish qonun qoidalariga rioya etishlarini nazorat qilib boradi.",
-
-
     "LIBRARY_RESOURCES": "Axborot-kutubxona resurslari bilan xizmat ko‘rsatish bo‘limi",
     "LIBRARY_RESOURCES1": "Kutubxona xizmatlariga doir ma’lumotlarni kitobxonlarga yetkazadi;",
     "LIBRARY_RESOURCES2": "Kutubxona jamg‘armasidagi adabiyotlar va ko‘rsatilgan axborot xizmat turlarini targ‘ibot qiladi;",
@@ -207,8 +178,6 @@
     "LIBRARY_RESOURCES12": "ARM fondiga kelib tushayotgan va undan chiqib ketayotgan xujjatlarning belgilangan hisobga olish birliklarida jamlama va yakka tartibda hisobga olishni amalga oshiradi;",
     "LIBRARY_RESOURCES13": "Bibliografik jarayonlar va talabalarga xizmat ko‘rsatish darajasini ko‘taradi;",
     "LIBRARY_RESOURCES14": "Foydalanuvchilarga tarkatilgan kitoblar va boshqa hujjatlarni o‘z vaqtida kutubxonaga qaytarishni muntazam nazorat qilb boradi.",
-
-
     "ELECTRONIC_INFORMATION": "Elektron axborot resurslari bo‘limi",
     "ELECTRONIC_INFORMATION1": "Markazdagi mavjud kompyuter texnologiyalarining dasturlarini to‘g‘ri ishlashini nazorat qiladi;",
     "ELECTRONIC_INFORMATION2": "Kompyuterlarni texnik ko‘rikdan o‘tkazib turish va ta’mirlash ishlarini tashkil qiladi;",
@@ -222,8 +191,6 @@
     "ELECTRONIC_INFORMATION10": "Hisobga olish hujjatlarini uzoq muddat saqlash va ochish imkonini beradigan elektron tashuvchilarda kompyuter shaklida jamlama va yakka tartibda hisobga olishni ta’minlaydi.",
     "ELECTRONIC_INFORMATION11": "Hisobga olish hujjatlarida audiovizual, elektron nashrlarni aks ettiradi.",
     "ELECTRONIC_INFORMATION12": "O‘z vaqtida profilaktik tadbirlar o‘tkazilishi ustidan nazoratni amalga oshiradi.",
-
-
     "FOREIGN_RESOURCES": "Xorijiy axborot-kutubxona resurslari bilan ishlash bo‘limi",
     "FOREIGN_RESOURCES1": "Axborot-kutubxona muassasalarining ilmiy-tadqiqot va ilmiy-metodik ishlariga tashkiliy-metodik rahbarlik qilish, ularni muvofiqlashtirish, axborot-kutubxona faoliyatini amalga oshirish doirasida, shu jumladan axborot resurslarini almashtirish va o‘zaro foydalanish borasida ular bilan samarali o‘zaro hamkorlikni ta’minlashni tashkil qiladi;",
     "FOREIGN_RESOURCES2": "Aholiga axborot-kutubxona xizmati ko‘rsatish shart-sharoitlarini, shakl va metodlarini takomillashtirish, maxsus dasturiy komplekslarni joriy etadi, elektron axborot-ma’lumot xizmatlar yaratadi, zamonaviy kompyuter vositalaridan va ma’lumotlar uzatish texnologiyalaridan foydalanish asosida axborot-kutubxona faoliyati jarayonlarining avtomatlashtirilishini ta’minlashni tashkil qilish;",
@@ -236,8 +203,6 @@
     "FOREIGN_RESOURCES9": "Xorijiy bo'lim fondida saqlanayotgan adabiyotlar va xujjatlarga javobgarligini ta'minlash;",
     "FOREIGN_RESOURCES10": "Bibliografik jarayonlar va talabalarga xizmat ko'rsatish ko'taradi;",
     "FOREIGN_RESOURCES11": "Samarali tarqatilgan kitoblar va boshqa hujjatlarni o'z vaqtida kutubxonaga tozalashni muntazam nazorat qilib boradi.",
-
-
     "BRANCH1_HEADER": "Axborot Resurs Markazi",
     "BRANCH1_TEXT1": "Bugungi O‘zbekiston Respublikasi Prezidentining 2006-yil 20-iyundagi “Respublika aholisini axborot kutubxona bilan ta’minlashni tashkil etish to‘g’risidagi PQ-381 soni qaroriga asosan Sharof Rashidov nomidagi Samarqand davlat universitetining Ilmiy axborot – resurs markazi (ARBM) qoshida Axborot-resurs markazi (ARM) tashkil etildi. Markaz rasman 2023-yil 4-sentabrdan o‘z faoliyatini boshladi.",
     "BRANCH1_TEXT2": "Hozirgi kunda Axborot-resurs markazida 3 ta bo‘limlar mavjud:",
@@ -247,6 +212,42 @@
     "BRANCH1_TEXT6": "ARMda universitet talabalariga tezkor va  sifatli xizmat ko‘rsatish uchun barcha shart-sharoitlar yaratilgan. Jumladan, markazda  barcha qulayliklar va jihozlarga ega bo‘lgan o‘quv zallari, elektron darsliklar va ilmiy va ommabop kitoblardan foydalanish uchun uzluksiz internet bilan ta’minlangan kompyuter xonalari, audio va lingafon xonalari, turli xildagi ijodiiy uchrashuvlar, tadbirlarni o‘tkazish uchun faollar zali, hamda ijodkor talabalar uchun turli yo‘nalishdagi to‘garaklar ham mavjud. Bundan tashqari, talabalar kunning istalgan vaqtida tashrif buyurib badiiy asarlar, darsliklar hamda turli xildagi o‘quv qo‘llanmalarni mutolaa qilishi, ijaraga olishi va foydalanishi mumkin. Ziyo maskaniga tashrif buyurgan talaba yoshlar nafaqat kitob mutolaa qilishlari, shu bilan birga, kompyuter va uzluksiz internet xizmatlaridan ham foydalanishlari mumkin. O‘quv zallari 2-smenada, ya’ni soat 8:00  dan 20:00 gacha faoliyat olib boradi.",
     "BRANCH1_TEXT7": "Fan va texnika taraqqiy etgan davrda kutubxonalarning missiyasi o‘zgardi, kutubxonachining professional faoliyatida ham qoidalar yangilanishiga ehtiyoj paydo bo‘ldi. Endi tadbirlar miqdori, kitobxonlar va berilgan kitoblar soni kabi ko‘rsatkichlar Axborot-resurs markazi faoliyatini baholashda bosh omil bo‘la olmaydi. Kutubxonachidan audiovizual va elektron hujjatlar, zamonaviy texnika bilan ishlash malakasi ham talab etiladi.  Yuqorida keltirilgan talablarni inobatga olgan holda hozirda Axborot-resurs markazida foydalanuvchilarning axborot madaniyatini oshirish, ta’lim va ilmiy, individual ehtiyojlarini qondiradigan zamonaviy axborot mahsulotlar bilan ta’minlash hamda kutubxona faoliyatiga doir barcha xizmatlar va servislar yo‘lga qo‘yilgan. Kutubxonani rivojlantirishni ta’minlash, kutubxona mutaxassislarini zamonaviy talablar va professional standartlarga muvofiq o‘qitish orqali ularning kasbiy saviyasini oshirish hamda  kutubxonani mintaqaviy uslubiy markaz sifatida etakchi mavqeini mustahkamlash bo‘yicha barcha chora tadbirlar amalga oshirilib kelmoqda.  Buning uchun Axborot-resurs markazi xodimlari va o‘quvchilarning ishlashi uchun barcha qulay sharoit yaratilgan.",
     "BRANCH1_TEXT8": "Аyni damda ham kutubxona jamgʼarmasi yangi-yangi kitoblar, qoʼlyozmalar, axborotlar va maʼlumotlar bilan muntazam boyimoqda.",
-    "BRANCH1_TEXT9": "Аsrlar qaʼridan kelayotgan koʼhna va navqiron Samarqand bagʼridagi ushbu ulugʼ dargohda hali koʼplab Аbdurauf Fitrat va Usmon Nosirlar avlodlari tahsil olishlari shubhasiz."
-
+    "BRANCH1_TEXT9": "Аsrlar qaʼridan kelayotgan koʼhna va navqiron Samarqand bagʼridagi ushbu ulugʼ dargohda hali koʼplab Аbdurauf Fitrat va Usmon Nosirlar avlodlari tahsil olishlari shubhasiz.",
+    "community": {
+        "hero_title": "Jamoatchilik uchun kutubxona xizmatlari",
+        "hero_subtitle": "SamDU kutubxonasi barcha ilmga chanqoqlar uchun ochiq",
+        "sections": {
+            "services_title": "1. Jamoatchilik uchun xizmatlar",
+            "services_desc": "Universitet kutubxonasi nafaqat talaba va xodimlar, balki keng jamoatchilik uchun ham ochiq. Ushbu bo‘lim orqali tashqi foydalanuvchilar kutubxona resurslaridan foydalanish tartibi, mavjud xizmatlar va imkoniyatlar bilan tanishishlari mumkin.",
+            "list": {
+                "membership": "Kutubxonaga a’zolik (ro‘yxatdan o‘tish)",
+                "halls": "O‘quv zallari — jamoatchilik uchun ajratilgan",
+                "e_resources": "Elektron resurslardan foydalanish",
+                "consulting": "Konsultatsiya xizmati (ilmiy adabiyotlar bo‘yicha)"
+            },
+            "reg_title": "2. Ro‘yxatdan o‘tish tartibi",
+            "who_can": "Kimlar ro‘yxatdan o‘tishi mumkin:",
+            "docs_required": "Talab etiladigan hujjatlar:",
+            "reg_steps": "Ro‘yxatdan o‘tish bosqichlari:",
+            "validity": "A’zolik muddati: 1 yil (uzaytirish mumkin)"
+        },
+        "rules": {
+            "title": "O‘quv zallari va qoidalar",
+            "work_hours": "Ish vaqti: Dushanba–Shanba: 09:00–18:00",
+            "sunday": "Yakshanba: dam olish kuni",
+            "silence": "Tinchlikni saqlash majburiy",
+            "careful": "Kitoblar ehtiyotkorlik bilan ishlatilishi kerak",
+            "no_food": "Ovqatlanish taqiqlanadi"
+        },
+        "contact": {
+            "title": "Bog‘lanish ma’lumotlari",
+            "field": "Maydon",
+            "info": "Ma’lumot",
+            "phone": "Telefon",
+            "email": "Email",
+            "address": "Manzil",
+            "responsible": "Mas’ul xodim",
+            "address_val": "Kutubxona binosi, 2-qavat"
+        }
+    }
 }

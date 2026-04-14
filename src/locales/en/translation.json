@@ -30,7 +30,6 @@
     "USER_INFORMATION": "About the user",
     "ORDER_BOOKS_HEADER": "Ordered books",
     "UPLOAD_IMAGE": "Drag and drop or click to rip the image",
-
     "ADD_FOWARATE": "Add to Favorites",
     "DOWNLOAD": "Download",
     "ONLINE_READ": "Online reading",
@@ -40,32 +39,21 @@
     "ORDER_BOOK_COUNT": "The number of kits currently available in the library:",
     "SAVE": "Save",
     "CANCEL": "Cancellation",
-
     "INFORMATION1": "Fund of the main information-resource center",
     "INFORMATION2": "The number of electronic books",
     "INFORMATION3": "Number of readers",
     "INFORMATION4": "Number of users",
-
     "UNIVER_NAME": "Samarkand State University named after Sharof Rashidov",
     "UNIVER_NAME_WEB": "Arboretum Resource Center website",
     "UNIVER_NAME_CATEGORY_HEADER": "Books available on this site",
-
-
     "LINKS": "Useful links",
     "ADDRESS": "Address",
     "NETWORKS": "We are on social networks",
     "BOOK": "books",
     "MAP": "View map",
-
-
     "ORDER_BOOK_SEARCH_HEADER": "Search for books by title",
-
-
-
     "FILTER": "Sort by book information",
     "SORT": "Sorting",
-    
-
     "HOME": "Home",
     "CENTER": "Center",
     "SECTIONS": "Sections",
@@ -87,8 +75,7 @@
     "PARTNERS": "International source of scientific information",
     "POSTS": "Posts",
     "NEWS": "News",
-    "Journals":"Magazines",
-
+    "Journals": "Magazines",
     "ISBN": "ISBN",
     "UDK": "UDK",
     "LANGUAGE_BOOK": "Language",
@@ -98,14 +85,11 @@
     "TAGS": "Tags",
     "PUBLISHER_DATA": "Date of publication",
     "ABSTRACT": "Abstract",
-
     "ATTENDANCE_HEADER": "Main Information Resource Center of Samarkand State University named after Sharof Rashidov",
     "QRCODE": "Scan the QR Code through the mobile app to check-in",
     "ATTENDANCE_INPUT": "Enter your Hemis ID or Email...",
     "CONFIRM": "Confirmation",
     "DOWNLOAD_APP": "Download mobile application",
-
-
     "CENTER_ABOUT": "About the Center",
     "CENTER_ABOUT1": "The fundamental library of Samarkand State University was established in 1927. In 2006, the Scientific Information Resource Center of Samarkand State University was established based on the decision of the President of the Republic of Uzbekistan dated June 20, No. In this case, the system of the center and its activities have changed fundamentally.",
     "CENTER_ABOUT2": "Currently, ARBM has 5 departments:",
@@ -117,8 +101,6 @@
     "CENTER_ABOUT8": "The general fund of the Main Information Resource Center of Samarkand State University is 2,709,527 copies. Of this, textbooks - 436,202 copies, study guides - 628,171 copies, scientific literature - 958,791 copies, fiction - 173,132 copies, other literature - 293,696 copies, and foreign literature - 221,253 copies.",
     "CENTER_ABOUT9": "ARBM and its affiliates have 19,616 users. Of these, 18,442 are students, 1,174 are professors and other users.",
     "CENTER_ABOUT10": "ARBM and its branches have a total of 7 educational halls and 430 jobs are created there. The 3 study halls located near the central study hall and student residence of ARBM operate in the 2nd shift, i.e. from 8:00 a.m. to 8:00 p.m.",
-
-
     "CENTER_HISTORY": "Center History",
     "CENTER_HISTORY1": "The university is a place of scientific thought, a place of education, a place that gives deep knowledge and enlightenment to the talented children of our people, shapes the worldview of our youth, and starts the path of human perfection - this is the university library.",
     "CENTER_HISTORY2": "In the same place, the University Fundamental Library, which opened its educational doors to students in 1927, took its first steps in the current building of the Faculty of Biology. There were only 3 people working in the library, and the collection of books was limited, mainly from the universities of Moscow, Kazan, Saratov, and Baku. The collection of books increased more and more. The number of students also increased.",
@@ -136,8 +118,6 @@
     "CENTER_HISTORY14": "•  Department of electronic information resources;",
     "CENTER_HISTORY15": "•  Department for working with foreign information-library resources;",
     "CENTER_HISTORY16": "At IARBM, all conditions have been created to provide fast and high-quality services to university students. In particular, the center has classrooms with all facilities and equipment, computer rooms with continuous internet for using electronic textbooks and scientific and popular books, audio and language rooms, activists for holding various creative meetings and events. hall, as well as clubs of various directions for creative students. In addition, students can visit at any time of the day to read, rent and use artworks, textbooks and various study guides. Students and young people visiting Ziya's residence can not only read books, but also use computers and continuous Internet services. Study halls operate in the 2nd shift, i.e. from 8:00 to 20:00.",
-
-
     "ARM": "Rules for using the information resource center",
     "ARM1": "Users can obtain any documents from the IRC fund for temporary use, as well as order and receive printed or electronic copies of documents from the IRC of the region and other libraries through the system of electronic delivery of documents;",
     "ARM2": "In order to become a member of the IRC, users must submit a birth certificate, passport or a substitute document, the required number of photographs, and provide information to issue a reader's ticket and registration form.",
@@ -148,9 +128,6 @@
     "ARM7": "Persons who have caused damage to the ARM fund shall be held accountable in a material, criminal or other way in accordance with the law.",
     "ARM8": "Users who have lost documents and materials received from the IRC fund or damaged them to the extent that they can be restored may replace them with documents and materials recognized by the same party as equally valuable (including copies), if replacement is not possible. must pay several times their value. The amount of payment in multiples of the value is determined by ARM specialists or involved specialists based on the value of the lost or invalidated document and in accordance with the applicable regulatory documents.",
     "ARM9": "Users may be deprived of the right to use the IRC for a period determined by the IRC administration for violating the IRC usage rules.",
-
-
-
     "PUBLISHING_DEPARTMENT": "Scientific-methodical and informational (periodicals) department",
     "PUBLISHING_DEPARTMENT1": "He directs the work of all the employees of the department, provides information about their services to the readers.",
     "PUBLISHING_DEPARTMENT2": "Promotes the department's fund and information services.",
@@ -169,9 +146,6 @@
     "PUBLISHING_DEPARTMENT15": "Improvement of service delivery methods, facilities, accessibility of library services and products to everyone.",
     "PUBLISHING_DEPARTMENT16": "The department supervises employees' compliance with production and labor discipline, labor protection, technical safety and fire protection laws.",
     "PUBLISHING_DEPARTMENT17": "Development of proposals and coordination of measures for retraining and upgrading the personnel of information-library institutions in training courses under the National Library and in regional information-library centers.",
-
-
-
     "GANTHERING_RESOURCES": "Information-library resource collection, cataloging and systematization department",
     "GANTHERING_RESOURCES1": "Provides readers with information about department services;",
     "GANTHERING_RESOURCES2": "Promotes the fund of the department and the types of information services provided;",
@@ -189,8 +163,6 @@
     "GANTHERING_RESOURCES14": "Considers that the fund is provided based on the request of readers;",
     "GANTHERING_RESOURCES15": "Provides the account of the library fund, which reflects the arrival of documents to the fund, the amount of documents left from the fund, the total amount of the fund of the library and its departments, how the fund is stored, statistical calculation;",
     "GANTHERING_RESOURCES16": "The department supervises employees' compliance with production and labor discipline, labor protection, technical safety and fire protection laws.",
-
-
     "LIBRARY_RESOURCES": "Service department with information-library resources",
     "LIBRARY_RESOURCES1": "Provides information about library services to readers;",
     "LIBRARY_RESOURCES2": "Promotes literature and information services in the library collection;",
@@ -206,8 +178,6 @@
     "LIBRARY_RESOURCES12": "Carries out aggregate and individual accounting of documents entering and leaving the ARM fund in specified accounting units;",
     "LIBRARY_RESOURCES13": "Improves bibliographic processes and student services;",
     "LIBRARY_RESOURCES14": "Regularly monitors the timely return of books and other documents distributed to users to the library.",
-
-
     "ELECTRONIC_INFORMATION": "Department of electronic information resources",
     "ELECTRONIC_INFORMATION1": "Controls the correct operation of the existing computer technology programs in the center;",
     "ELECTRONIC_INFORMATION2": "Organizes maintenance and repair of computers;",
@@ -221,8 +191,6 @@
     "ELECTRONIC_INFORMATION10": "It provides summary and individual accounting in the form of a computer on electronic carriers that allow long-term storage and opening of accounting documents.",
     "ELECTRONIC_INFORMATION11": "Audiovisual, electronic publications are reflected in accounting documents.",
     "ELECTRONIC_INFORMATION12": "Controls the implementation of preventive measures in a timely manner.",
-
-
     "FOREIGN_RESOURCES": "Department of working with foreign information-library resources",
     "FOREIGN_RESOURCES1": "Organizational-methodical management of scientific-research and scientific-methodical works of information-library institutions, their coordination, as part of the implementation of information-library activities, including the exchange and mutual use of information resources, to ensure effective cooperation with them organizes;",
     "FOREIGN_RESOURCES2": "Improving the conditions, forms and methods of providing information-library services to the population, introducing special software complexes, creating electronic information-information services, automating the processes of information-library activities based on the use of modern computer tools and data transmission technologies. organization of supply;",
@@ -235,8 +203,6 @@
     "FOREIGN_RESOURCES9": "Ensuring responsibility for the literature and documents kept in the fund of the foreign department;",
     "FOREIGN_RESOURCES10": "Raises bibliographic processes and student services;",
     "FOREIGN_RESOURCES11": "Regularly supervises the timely clearance of books and other documents to the library that are efficiently distributed.",
-
-
     "BRANCH1_HEADER": "Information Resource Center",
     "BRANCH1_TEXT1": "According to the decision of the President of the Republic of Uzbekistan dated June 20, 2006 Resolution of the President No. 381 - a resource center (ARM) was established. The center officially started its operation on September 4, 2023.",
     "BRANCH1_TEXT2": "Currently, the Information Resource Center has 3 departments:",
@@ -246,6 +212,42 @@
     "BRANCH1_TEXT6": "All conditions have been created in ARM to provide fast and high-quality services to university students. In particular, the center has classrooms with all facilities and equipment, computer rooms with continuous internet for using electronic textbooks and scientific and popular books, audio and language rooms, activists for holding various creative meetings and events. hall, as well as clubs of various directions for creative students. In addition, students can visit at any time of the day to read, rent and use artworks, textbooks and various study guides. Students and young people visiting Ziya's residence can not only read books, but also use computers and continuous Internet services. Study halls operate in the 2nd shift, i.e. from 8:00 to 20:00.",
     "BRANCH1_TEXT7": "During the period of advancement of science and technology, the mission of libraries has changed, and there is a need to update the rules in the librarian's professional activity. Now, indicators such as the number of events, readers and the number of given books cannot be the main factor in evaluating the activity of the Information Resource Center. A librarian is also required to have skills in working with audiovisual and electronic documents and modern technology. Taking into account the above-mentioned requirements, all services related to the improvement of information culture of users, provision of modern information products that meet educational and scientific, individual needs, and library activities have been established in the Information Resource Center. All measures are being taken to ensure the development of the library, increase their professional level by training library specialists in accordance with modern requirements and professional standards, and strengthen the leading position of the library as a regional methodological center. For this purpose, all favorable conditions have been created for the work of the employees and students of the Information Resource Center.",
     "BRANCH1_TEXT8": "At the moment, the library collection is regularly enriched with new books, manuscripts, information and data.",
-    "BRANCH1_TEXT9": "Undoubtedly, many descendants of Abdurauf Fitrat and Osman Nasir will still study in this great dargah in the heart of ancient and modern Samarkand."
-
+    "BRANCH1_TEXT9": "Undoubtedly, many descendants of Abdurauf Fitrat and Osman Nasir will still study in this great dargah in the heart of ancient and modern Samarkand.",
+    "community": {
+        "hero_title": "Library Services for the Community",
+        "hero_subtitle": "SamSU Library is open to everyone seeking knowledge",
+        "sections": {
+            "services_title": "1. Public Services",
+            "services_desc": "The university library is open not only to students and staff but also to the general public. Through this section, external users can learn about resource usage and available services.",
+            "list": {
+                "membership": "Library membership (registration)",
+                "halls": "Reading rooms — designated for the community",
+                "e_resources": "Access to electronic resources",
+                "consulting": "Consultation services (on scientific literature)"
+            },
+            "reg_title": "2. Registration Procedure",
+            "who_can": "Who can register:",
+            "docs_required": "Required documents:",
+            "reg_steps": "Registration steps:",
+            "validity": "Membership term: 1 year (renewable)"
+        },
+        "rules": {
+            "title": "Reading Rooms & Rules",
+            "work_hours": "Working hours: Monday–Saturday: 09:00–18:00",
+            "sunday": "Sunday: closed",
+            "silence": "Silence is mandatory",
+            "careful": "Books must be handled with care",
+            "no_food": "Food and drinks are prohibited"
+        },
+        "contact": {
+            "title": "Contact Information",
+            "field": "Field",
+            "info": "Information",
+            "phone": "Phone",
+            "email": "Email",
+            "address": "Address",
+            "responsible": "Person in charge",
+            "address_val": "Library building, 2nd floor"
+        }
+    }
 }
